@@ -25,6 +25,7 @@ from docx.shared import Cm, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / "templates"
+PACKS = ROOT / "packs.yaml"
 DIST = ROOT / "dist"
 
 INLINE = re.compile(
@@ -323,6 +324,8 @@ def build(template_path: Path, slug: str) -> dict:
     document.save(docx_path)
     markdown_path = DIST / f"{slug}.md"
     shutil.copyfile(template_path, markdown_path)
+    readme_path = DIST / f"{slug}.README.md"
+    shutil.copyfile(template_path.parent / "README.md", readme_path)
 
     return {
         "slug": slug,
@@ -344,11 +347,15 @@ def build(template_path: Path, slug: str) -> dict:
         "section_34_scope": data.get("section_34_scope"),
         "not_for": data.get("not_for"),
         "license": data["license"],
+        "subcategory": data.get("subcategory"),
+        "when_to_use": data.get("when_to_use"),
         "markdown": f"{slug}.md",
         "docx": f"{slug}.docx",
+        "readme": f"{slug}.README.md",
         "sha256": {
             f"{slug}.md": sha256_file(markdown_path),
             f"{slug}.docx": sha256_file(docx_path),
+            f"{slug}.README.md": sha256_file(readme_path),
         },
     }
 
@@ -367,8 +374,9 @@ def main() -> int:
         index.append(build(template_path, folder.name))
         print(f"built {folder.name}")
 
+    packs = yaml.safe_load(PACKS.read_text(encoding="utf-8")) or []
     (DIST / "index.json").write_text(
-        json.dumps({"count": len(index), "templates": index}, indent=2) + "\n",
+        json.dumps({"count": len(index), "templates": index, "packs": packs}, indent=2) + "\n",
         encoding="utf-8",
     )
     print(f"wrote {DIST / 'index.json'}")

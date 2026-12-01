@@ -1,0 +1,23 @@
+# Packs group templates by the moment someone needs them. A pack is "launched"
+# only when every template in it is advocate_reviewed and downloadable; the site
+# shows the others as "Coming next". Slugs not yet in templates/ are planned.
+- slug: starter
+  title: Starter Pack
+  audience: Founders and developers setting up a business
+  description: The first three documents most Kenyan startups need, from the first conversation with a partner to the first hire and the first user.
+  templates: [mutual-nda, employment-contract, privacy-policy-dpa]
+- slug: freelancer
+  title: Freelancer Pack
+  audience: Developers and consultants working for clients
+  description: Agree the work, protect what you share and get paid.
+  templates: [mutual-nda, contractor-agreement, statement-of-work]
+- slug: first-hire
+  title: First-Hire Pack
+  audience: Businesses hiring their first employees
+  description: Make the offer, sign the contract and keep your work your own.
+  templates: [offer-letter, employment-contract, employee-ip-nda]
+- slug: saas-launch
+  title: SaaS Launch Pack
+  audience: Teams launching a software product in Kenya
+  description: The public terms and data protection documents a product needs on launch day.
+  templates: [privacy-policy-dpa, terms-of-use, data-processing-agreement, cookie-notice]

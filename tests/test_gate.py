@@ -157,7 +157,7 @@ class GateTest(unittest.TestCase):
         self.assertNotIn("Reviewed", footer)
         self.assertIn("Template v0.1.0", footer)
         self.assertNotIn("advocate_reviewed", document.core_properties.comments)
-        self.assertEqual(set(entry["sha256"]), {"sample.md", "sample.docx"})
+        self.assertEqual(set(entry["sha256"]), {"sample.md", "sample.docx", "sample.README.md"})
 
 
 if __name__ == "__main__":

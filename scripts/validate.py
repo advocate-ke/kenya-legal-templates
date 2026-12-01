@@ -230,8 +230,35 @@ def validate_all(
     return failures, warnings, count
 
 
+def check_packs(path: Path, templates: Path) -> list[str]:
+    """Packs need unique slugs, a title, a description and at least one template."""
+    if not path.exists():
+        return ["missing packs.yaml"]
+    packs = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    existing = {p.name for p in templates.iterdir() if p.is_dir()}
+    errors: list[str] = []
+    seen: set[str] = set()
+    for pack in packs:
+        slug = pack.get("slug", "")
+        if not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", slug) or slug in seen:
+            errors.append(f"pack slug invalid or duplicated: {slug!r}")
+        seen.add(slug)
+        for field in ("title", "audience", "description"):
+            if not pack.get(field):
+                errors.append(f"pack {slug}: missing {field}")
+        members = pack.get("templates") or []
+        if not members:
+            errors.append(f"pack {slug}: no templates")
+        if not any(member in existing for member in members):
+            errors.append(f"pack {slug}: none of its templates exist yet")
+    return errors
+
+
 def main() -> int:
     failures, warnings, count = validate_all()
+    pack_errors = check_packs(ROOT / "packs.yaml", TEMPLATES)
+    if pack_errors:
+        failures["packs.yaml"] = pack_errors
 
     if failures:
         print("Validation failed:")
