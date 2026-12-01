@@ -11,7 +11,7 @@ set -euo pipefail
 
 tag="${1:-}"
 app="${2:-}"
-repo="${KLT_REPO:-advocates-ke/kenya-legal-templates}"
+repo="${KLT_REPO:-advocate-ke/kenya-legal-templates}"
 
 if [[ -z "$tag" || -z "$app" ]]; then
   echo "usage: scripts/vendor_release.sh <tag|local> <path-to-app-repo>" >&2
