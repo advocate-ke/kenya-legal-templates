@@ -149,6 +149,19 @@ def add_page_number(paragraph) -> None:
     add_field(paragraph, "NUMPAGES")
 
 
+def starter_cover_note_lines(data: dict, slug: str) -> list[str]:
+    """The disclaimer a starter template carries before any advocate review."""
+    return [
+        f"{data['title']}, version {data['version']}.",
+        "This is a starter template. It has not been reviewed by an advocate.",
+        "It is a starting point, not legal advice. It may not fit your facts or the current law. "
+        "Using it does not create an advocate–client relationship with advocates.ke.",
+        "Have a Kenyan advocate review and adapt it before you sign or rely on it.",
+        f"Find an advocate: {SITE}.",
+        "Released under CC0 1.0.",
+    ]
+
+
 def cover_note_lines(data: dict, slug: str) -> list[str]:
     """Review credit for a reviewed template. Wording is approved in the review agreement."""
     return [
@@ -166,12 +179,18 @@ def cover_note_lines(data: dict, slug: str) -> list[str]:
     ]
 
 
-def add_cover_note(document: Document, data: dict, slug: str) -> None:
-    """A separate first page, so the credit never sits on the contract a party signs."""
+def add_cover_note(document: Document, data: dict, slug: str, starter: bool = False) -> None:
+    """A separate first page, so the status never sits on the contract a party signs."""
     heading = document.add_paragraph()
     heading.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    add_run(heading, "About this template — delete this page before you use it", bold=True)
-    for line in cover_note_lines(data, slug):
+    add_run(
+        heading,
+        "About this starter template — delete this page before you use it"
+        if starter
+        else "About this template — delete this page before you use it",
+        bold=True,
+    )
+    for line in (starter_cover_note_lines(data, slug) if starter else cover_note_lines(data, slug)):
         paragraph = document.add_paragraph()
         paragraph.alignment = WD_ALIGN_PARAGRAPH.LEFT
         add_run(paragraph, line)
@@ -234,8 +253,9 @@ def build(template_path: Path, slug: str) -> dict:
     document.core_properties.subject = data["summary"]
 
     reviewed = data.get("review_status") == "advocate_reviewed"
-    if reviewed:
-        add_cover_note(document, data, slug)
+    starter = data.get("review_status") == "starter"
+    if reviewed or starter:
+        add_cover_note(document, data, slug, starter=starter)
 
     lines = body.splitlines()
     title_seen = False
@@ -287,6 +307,17 @@ def build(template_path: Path, slug: str) -> dict:
                     banner_run.font.size = Pt(9)
                     banner_run.font.name = "Times New Roman"
                     banner_run.font.color.rgb = RGBColor(0xB4, 0x23, 0x18)
+                elif data.get("review_status") == "starter":
+                    banner = document.add_paragraph()
+                    banner.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                    banner_run = banner.add_run(
+                        "STARTER TEMPLATE — not reviewed by an advocate. Not legal advice. "
+                        "Have a Kenyan advocate review it before you use it."
+                    )
+                    banner_run.bold = True
+                    banner_run.font.size = Pt(9)
+                    banner_run.font.name = "Times New Roman"
+                    banner_run.font.color.rgb = RGBColor(0xB4, 0x23, 0x18)
                 continue
             style = {2: "Heading 1", 3: "Heading 2", 4: "Heading 3"}.get(level, "Heading 3")
             paragraph = document.add_paragraph(style=style)
@@ -324,6 +355,8 @@ def build(template_path: Path, slug: str) -> dict:
     # The footer repeats on every signed page, so it carries no review credit.
     if reviewed:
         footer_text = f"Template v{data['version']} · CC0 1.0"
+    elif starter:
+        footer_text = "STARTER — not reviewed · CC0 1.0 · Not legal advice"
     else:
         footer_text = "DRAFT — not reviewed · CC0 1.0 · Not legal advice"
     credit = footer.add_run(footer_text)

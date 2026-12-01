@@ -15,7 +15,7 @@ statutes:
   - "Companies Act, 2015"
 version: "0.1.0"
 updated: "2026-11-30"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "Two-way confidentiality agreement for Kenyan parties exploring a business relationship, with data protection and compelled-disclosure clauses."

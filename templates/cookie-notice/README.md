@@ -2,7 +2,7 @@
 
 A public notice for a Kenyan website or app that uses cookies, pixels, local storage or similar tracking technologies. It explains the categories, consent and choices.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

@@ -17,7 +17,7 @@ statutes:
   - "Kenya Information and Communications Act (Cap. 411A)"
 version: "0.1.0"
 updated: "2026-12-01"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "An agreement for a Kenyan employee covering confidentiality, IP assignment, moral rights, pre-existing IP and return of materials."

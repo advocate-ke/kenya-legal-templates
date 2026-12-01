@@ -18,7 +18,7 @@ statutes:
   - "Kenya Information and Communications Act (Cap. 411A)"
 version: "0.1.0"
 updated: "2026-12-01"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "Agreement for a Kenyan business to engage an independent contractor, covering scope, fees, tax, IP ownership, confidentiality and no employment relationship."

@@ -2,9 +2,9 @@
 
 The corpus grows by demand, not by volume. The categories below come from an internal analysis of 1,611 Kenyan documents that people actually search for. The counts are a demand signal, not a target.
 
-## Content complete (drafts)
+## Starter content complete
 
-The first ten templates are drafted and cover all four launch packs:
+The first ten templates are starter templates and cover all four launch packs:
 
 - [x] Mutual Non-Disclosure Agreement
 - [x] Employment Contract, permanent
@@ -17,7 +17,7 @@ The first ten templates are drafted and cover all four launch packs:
 - [x] Data Processing Agreement
 - [x] Cookie Notice
 
-They are all `draft`. The next gate is advocate review.
+They are all `starter`, published with the not-reviewed disclaimer. The next gate is advocate review.
 
 ## Now (v0.1)
 

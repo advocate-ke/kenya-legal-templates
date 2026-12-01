@@ -2,7 +2,7 @@
 
 Free, open-source legal templates drafted for Kenyan law. Every template is written in plain English, cites the relevant Kenyan statutes, and is reviewed by a named advocate before it is marked as reviewed.
 
-**Status: v0.1 — all ten templates in this repository are drafts and have not yet been reviewed by an advocate. The Starter Pack's three documents are the first review target. Do not rely on a template until its `review_status` is `advocate_reviewed`.**
+**Status: v0.1 starter release — all ten templates are starter templates. They have not been reviewed by an advocate. They are free starting points, not legal advice. The Starter Pack's three documents are the first advocate-review target. `review_status: advocate_reviewed` is the higher tier.**
 
 Inspired by [General Legal's legal-templates](https://github.com/General-Legal/legal-templates) (CC0). This project is independent and not affiliated with General Legal.
 
@@ -23,16 +23,16 @@ This repository is a small, curated, machine-readable corpus. Quality over volum
 
 | Template | Category | Pack | Status |
 | --- | --- | --- | --- |
-| [Mutual Non-Disclosure Agreement](templates/mutual-nda/) | Commercial | Starter, Freelancer | draft |
-| [Employment Contract (Permanent)](templates/employment-contract/) | Employment | Starter, First-Hire | draft |
-| [Privacy Policy (Kenya)](templates/privacy-policy-dpa/) | Privacy & Data | Starter, SaaS Launch | draft |
-| [Independent Contractor Agreement](templates/contractor-agreement/) | Commercial | Freelancer | draft |
-| [Statement of Work](templates/statement-of-work/) | Commercial | Freelancer | draft |
-| [Employment Offer Letter](templates/offer-letter/) | Employment | First-Hire | draft |
-| [Employee IP and Confidentiality Agreement](templates/employee-ip-nda/) | Employment | First-Hire | draft |
-| [Website and App Terms of Use](templates/terms-of-use/) | Commercial | SaaS Launch | draft |
-| [Data Processing Agreement](templates/data-processing-agreement/) | Privacy & Data | SaaS Launch | draft |
-| [Cookie Notice](templates/cookie-notice/) | Privacy & Data | SaaS Launch | draft |
+| [Mutual Non-Disclosure Agreement](templates/mutual-nda/) | Commercial | Starter, Freelancer | starter |
+| [Employment Contract (Permanent)](templates/employment-contract/) | Employment | Starter, First-Hire | starter |
+| [Privacy Policy (Kenya)](templates/privacy-policy-dpa/) | Privacy & Data | Starter, SaaS Launch | starter |
+| [Independent Contractor Agreement](templates/contractor-agreement/) | Commercial | Freelancer | starter |
+| [Statement of Work](templates/statement-of-work/) | Commercial | Freelancer | starter |
+| [Employment Offer Letter](templates/offer-letter/) | Employment | First-Hire | starter |
+| [Employee IP and Confidentiality Agreement](templates/employee-ip-nda/) | Employment | First-Hire | starter |
+| [Website and App Terms of Use](templates/terms-of-use/) | Commercial | SaaS Launch | starter |
+| [Data Processing Agreement](templates/data-processing-agreement/) | Privacy & Data | SaaS Launch | starter |
+| [Cookie Notice](templates/cookie-notice/) | Privacy & Data | SaaS Launch | starter |
 
 ### Packs
 
@@ -41,7 +41,7 @@ This repository is a small, curated, machine-readable corpus. Quality over volum
 - **First-Hire Pack** — offer letter, employment contract and employee IP/confidentiality agreement.
 - **SaaS Launch Pack** — privacy policy, terms of use, data processing agreement and cookie notice.
 
-A pack is available on `advocates.ke/templates` only when every document in it is advocate-reviewed and downloadable. Until then it shows as "coming next".
+A pack is available on `advocates.ke/templates` when every document in it is downloadable. Until a document is advocate-reviewed, it is a starter template with a clear not-reviewed disclaimer.
 
 Each template folder contains:
 
@@ -65,7 +65,7 @@ A template is a starting point, not legal advice. See the disclaimer below.
 - **Templates and documentation:** [CC0 1.0 Universal](LICENSE). You can copy, modify and distribute them for any purpose, including commercially, without attribution.
 - **Scripts and tooling:** [MIT](LICENSE-CODE).
 
-Reviewed templates open with a cover page that names the reviewing advocate and the version. Delete it before you use the document: once you edit a template, it is no longer the reviewed text. If you republish a template unchanged, we ask, but do not require, that you keep the cover page and link back to advocates.ke/templates.
+Starter templates open with a cover page that says they have not been reviewed and are not legal advice. Reviewed templates open with a cover page that names the reviewing advocate and the version. Delete the cover page before you use the document: once you edit a template, it is no longer the reviewed or published text. If you republish a template unchanged, we ask, but do not require, that you keep the cover page and link back to advocates.ke/templates.
 
 ## Contributing
 

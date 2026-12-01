@@ -2,7 +2,7 @@
 
 An agreement for an employee who creates software, content, designs, inventions or other intellectual property. It protects confidential information and records who owns the work product.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

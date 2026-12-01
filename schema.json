@@ -80,7 +80,7 @@
     },
     "review_status": {
       "type": "string",
-      "enum": ["draft", "advocate_reviewed"]
+      "enum": ["draft", "starter", "advocate_reviewed"]
     },
     "reviewed_by": {
       "type": "string"

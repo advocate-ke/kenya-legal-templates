@@ -14,7 +14,7 @@ statutes:
   - "Kenya Information and Communications Act (Cap. 411A)"
 version: "0.1.0"
 updated: "2026-12-01"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "A cookie notice for a Kenyan website or app, covering cookie categories, consent, third parties and how to manage preferences."

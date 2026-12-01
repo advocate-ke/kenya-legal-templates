@@ -89,8 +89,8 @@ def check_required_fields(data: dict, slug: str) -> list[str]:
         errors.append("jurisdiction must be 'Kenya'")
     if data.get("license") != "CC0-1.0":
         errors.append("license must be 'CC0-1.0'")
-    if data.get("review_status") not in ("draft", "advocate_reviewed"):
-        errors.append("review_status must be 'draft' or 'advocate_reviewed'")
+    if data.get("review_status") not in ("draft", "starter", "advocate_reviewed"):
+        errors.append("review_status must be 'draft', 'starter' or 'advocate_reviewed'")
     if data.get("distribution") not in ("download", "guide_only"):
         errors.append("distribution must be 'download' or 'guide_only'")
     if data.get("category") not in SCHEMA["properties"]["category"]["enum"]:
@@ -111,6 +111,11 @@ def check_required_fields(data: dict, slug: str) -> list[str]:
         errors.append("search_terms must be a list of up to 30 non-empty phrases (100 characters each)")
     elif len(terms) != len(set(terms)):
         errors.append("search_terms must be unique")
+
+    if data.get("review_status") == "starter":
+        for field in ("reviewed_by", "lsk_number", "practice_year", "reviewed_on", "review_due", "reviewed_checksum"):
+            if data.get(field):
+                errors.append(f"starter templates must not claim a review ({field})")
 
     if data.get("review_status") == "advocate_reviewed":
         for field in (
@@ -287,6 +292,8 @@ def validate_all(
                 )
         if data.get("review_status") == "draft":
             warnings.append(f"{folder.name}: draft, not publishable on advocates.ke")
+        if data.get("review_status") == "starter":
+            warnings.append(f"{folder.name}: starter, publishable with the not-reviewed disclaimer")
         if errors:
             failures[folder.name] = errors
 

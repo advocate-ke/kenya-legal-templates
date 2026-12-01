@@ -2,7 +2,7 @@
 
 A conditional offer letter for a Kenyan employer. It records the role, pay, start date, probation and pre-employment checks before the full employment contract is signed.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

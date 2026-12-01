@@ -15,7 +15,7 @@ statutes:
   - "Data Protection (Complaints Handling and Enforcement Procedures) Regulations, 2021"
 version: "0.1.0"
 updated: "2026-12-01"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "A controller-processor agreement for Kenya, covering instructions, security, sub-processors, breach notification, data subject rights and cross-border transfers."

@@ -2,7 +2,7 @@
 
 A permanent employment contract for a monthly-paid employee in Kenya. It covers the written particulars required by the Employment Act, 2007 and the deductions that Kenyan payroll actually applies.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

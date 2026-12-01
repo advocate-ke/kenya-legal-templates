@@ -2,7 +2,7 @@
 
 A two-way confidentiality agreement for Kenyan parties who need to share sensitive information while exploring a deal.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

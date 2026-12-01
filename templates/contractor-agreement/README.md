@@ -2,7 +2,7 @@
 
 An agreement for a Kenyan business to engage a freelancer, consultant or contractor who runs their own business. It covers the work, the fee, tax, IP ownership, confidentiality and data protection.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

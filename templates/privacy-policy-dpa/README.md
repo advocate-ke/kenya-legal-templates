@@ -2,7 +2,7 @@
 
 A public privacy notice for a Kenyan website, app or online service. It is structured around the Data Protection Act, 2019 and the 2021 regulations.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

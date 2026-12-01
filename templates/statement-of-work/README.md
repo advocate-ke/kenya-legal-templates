@@ -2,7 +2,7 @@
 
 A statement of work for a defined project. It records the scope, deliverables, milestones, acceptance criteria, fees and change control that the main services agreement leaves for the project.
 
-**Status:** draft — not yet reviewed by an advocate. Do not rely on it until the status changes.
+**Status:** starter — not reviewed by an advocate. This is a starting point, not legal advice. Have an advocate review it before you use it.
 
 ## When to use
 

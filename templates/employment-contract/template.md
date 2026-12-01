@@ -19,7 +19,7 @@ statutes:
   - "Occupational Safety and Health Act, 2007"
 version: "0.1.0"
 updated: "2026-11-30"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "Permanent employment contract for Kenyan employers, covering statutory particulars, deductions, leave, notice, confidentiality, IP and data protection."

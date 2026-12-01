@@ -1,7 +1,7 @@
 # Legal verification notes
 
 **Review date:** 1 December 2026
-**Status:** pre-review research, not an advocate review. Every template remains `draft` until a named advocate signs it off under the review process.
+**Status:** starter release. The ten templates are published as starter templates with disclaimers. This is not an advocate review; every template remains `starter` until a named advocate signs it off under the review process.
 
 ## Purpose
 

@@ -16,7 +16,7 @@ statutes:
   - "Copyright Act, 2001"
 version: "0.1.0"
 updated: "2026-12-01"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "Terms of use for a Kenyan website or app, covering accounts, acceptable use, IP, payments, liability and disputes."

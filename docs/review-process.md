@@ -4,6 +4,19 @@ A template is only useful if a Kenyan advocate will put their name to it. The re
 
 Read [legal-verification.md](legal-verification.md) before starting a review. It records what has been checked against primary sources and what remains open.
 
+## Starter publication
+
+A low-risk template may be published as `starter` before an advocate review. A starter template:
+
+- carries the not-reviewed disclaimer cover page, banner and footer;
+- has no reviewer name, LSK number or review date;
+- carries a “have an advocate review this” call to action;
+- is not described as advocate-reviewed;
+- remains `starter` until a named advocate signs it off; and
+- may be downloaded from a tagged release.
+
+High-risk categories (Property, Family, Litigation, founder/shareholder/ESOP/term-sheet material) stay `guide_only` until the advice letter clears them. A starter template is never a substitute for the advocate review.
+
 ## Roles
 
 - **Drafter** — prepares the template and the folder README.

@@ -15,7 +15,7 @@ statutes:
   - "Data Protection (Complaints Handling and Enforcement Procedures) Regulations, 2021"
 version: "0.1.0"
 updated: "2026-11-30"
-review_status: "draft"
+review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
 summary: "Privacy policy for a Kenyan website or app, covering collection, lawful bases, sharing, cross-border transfers, retention, security and data subject rights."
