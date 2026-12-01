@@ -1,0 +1,71 @@
+name: build
+
+# Pin actions to commit SHAs before the repository is made public.
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install python-docx pyyaml
+
+      - name: Validate templates
+        run: python scripts/validate.py
+
+      - name: Test the trust gate
+        run: python -m unittest discover -s tests
+
+      - name: Build Word documents
+        run: python scripts/build_docx.py
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: templates-docx
+          path: dist/
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: validate-and-build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install python-docx pyyaml
+
+      - name: Validate, test and build
+        run: |
+          python scripts/validate.py
+          python -m unittest discover -s tests
+          python scripts/build_docx.py
+
+      - name: Create release
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --title "$GITHUB_REF_NAME" \
+            --notes "Kenyan Legal Templates $GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}

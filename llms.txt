@@ -1,0 +1,22 @@
+# Kenyan Legal Templates
+
+> Free legal templates drafted for Kenyan law. Markdown source, Word downloads, CC0 1.0. Templates only, not legal advice.
+
+Every template lists its Kenyan statutes, last updated date and review status. Check `review_status` before relying on a template: `draft` means it has not yet been reviewed by an advocate.
+
+## Templates
+
+- [Mutual Non-Disclosure Agreement](https://advocates.ke/templates/mutual-nda): two-way NDA for exploring a business relationship, governed by Kenyan law.
+- [Employment Contract (Permanent)](https://advocates.ke/templates/employment-contract): permanent employment contract aligned with the Employment Act, 2007 and current statutory deductions.
+- [Privacy Policy (Kenya)](https://advocates.ke/templates/privacy-policy-dpa): privacy policy for websites and apps under the Data Protection Act, 2019.
+
+## Documentation
+
+- [Editorial standards](https://advocates.ke/templates/docs/editorial-standards): drafting rules and structure.
+- [Review process](https://advocates.ke/templates/docs/review-process): how a template becomes advocate-reviewed.
+- [Roadmap](https://advocates.ke/templates/docs/roadmap): what is planned next.
+
+## Notes
+
+- License: CC0 1.0 for templates and documentation; MIT for scripts.
+- A template is a starting point. Have a Kenyan advocate review any document before you sign or rely on it.

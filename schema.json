@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://advocates.ke/templates/schema.json",
+  "title": "Kenyan Legal Template",
+  "description": "Metadata required for every template in this repository.",
+  "type": "object",
+  "required": [
+    "title",
+    "slug",
+    "category",
+    "jurisdiction",
+    "language",
+    "statutes",
+    "version",
+    "updated",
+    "review_status",
+    "distribution",
+    "license",
+    "summary"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Commercial",
+        "Employment",
+        "Property",
+        "Privacy & Data",
+        "Corporate",
+        "Family",
+        "Litigation",
+        "IP & Technology"
+      ]
+    },
+    "subcategory": {
+      "type": "string"
+    },
+    "jurisdiction": {
+      "const": "Kenya"
+    },
+    "language": {
+      "type": "string",
+      "enum": ["en", "sw", "en+sw"]
+    },
+    "statutes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "updated": {
+      "description": "Last time the text changed, whether reviewed or not.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["draft", "advocate_reviewed"]
+    },
+    "reviewed_by": {
+      "type": "string"
+    },
+    "lsk_number": {
+      "type": "string"
+    },
+    "practice_year": {
+      "description": "LSK practising year at the time of review, for example 2026.",
+      "type": "string",
+      "pattern": "^[0-9]{4}$"
+    },
+    "reviewed_on": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "review_due": {
+      "description": "Next mandatory re-review date.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "reviewed_checksum": {
+      "description": "SHA-256 of the body after frontmatter, recorded at review.",
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "distribution": {
+      "description": "download: self-serve Word file. guide_only: information and a route to an advocate.",
+      "type": "string",
+      "enum": ["download", "guide_only"]
+    },
+    "section_34_cleared": {
+      "description": "Set to true only after written advice that the document is not restricted by section 34 of the Advocates Act.",
+      "type": "boolean"
+    },
+    "section_34_clearance_ref": {
+      "type": "string"
+    },
+    "section_34_scope": {
+      "description": "The exact scope cleared by the written advice, for example 'residential, short fixed term, unregistered'. The template's not_for must mirror it.",
+      "type": "string"
+    },
+    "license": {
+      "const": "CC0-1.0"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 280
+    },
+    "when_to_use": {
+      "type": "string"
+    },
+    "not_for": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "review_status": { "const": "advocate_reviewed" } },
+        "required": ["review_status"]
+      },
+      "then": {
+        "required": [
+          "reviewed_by",
+          "lsk_number",
+          "practice_year",
+          "reviewed_on",
+          "review_due",
+          "reviewed_checksum"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "distribution": { "const": "download" },
+          "category": { "enum": ["Property", "Family", "Litigation"] }
+        },
+        "required": ["distribution", "category"]
+      },
+      "then": {
+        "required": [
+          "section_34_cleared",
+          "section_34_clearance_ref",
+          "section_34_scope",
+          "not_for"
+        ],
+        "properties": {
+          "section_34_cleared": { "const": true }
+        }
+      }
+    }
+  ]
+}
