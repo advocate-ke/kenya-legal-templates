@@ -60,8 +60,7 @@ class GateTest(unittest.TestCase):
         self.set_field("review_status", '"advocate_reviewed"')
         for field, value in REVIEW.items():
             self.set_field(field, f'"{value}"')
-        data, body, readme = validate.read_template(self.folder)
-        self.set_field("reviewed_checksum", f'"{validate.review_digest(data, body, readme)}"')
+        self.set_field("reviewed_checksum", f'"{validate.review_digest(*validate.read_template(self.folder))}"')
 
     def failures(self) -> list[str]:
         failures, _, _ = validate.validate_all(self.templates, today=TODAY)
@@ -102,6 +101,27 @@ class GateTest(unittest.TestCase):
                 self.sign_off()
                 self.set_field(field, value)
                 self.assert_lock_broken()
+
+    def test_editing_the_example_breaks_the_lock(self) -> None:
+        self.sign_off()
+        example = self.folder / "example.yaml"
+        example.write_text(example.read_text(encoding="utf-8").replace("Pamoja Logistics Limited", "Another Party Limited"), encoding="utf-8")
+        self.assert_lock_broken()
+
+    def test_every_text_placeholder_needs_an_example(self) -> None:
+        example = self.folder / "example.yaml"
+        text = example.read_text(encoding="utf-8")
+        example.write_text(text.replace("Party B address: Pamoja Centre, Moi Avenue, Mombasa\n", ""), encoding="utf-8")
+        self.assertIn("example.yaml has no value for [[Party B address]]", self.failures())
+
+        example.write_text(text + "Not a placeholder: anything\n", encoding="utf-8")
+        self.assertIn("example.yaml value for [[Not a placeholder]] matches no placeholder", self.failures())
+
+        example.write_text(text.replace("Name: [Amina Wanjiru, Brian Otieno]", "Name: [A, B, C]"), encoding="utf-8")
+        self.assertTrue(any("lists 3 values for [[Name]], which appears 2 times" in e for e in self.failures()))
+
+        example.unlink()
+        self.assertTrue(any("missing example.yaml" in e for e in self.failures()))
 
     def test_dropping_a_statute_breaks_the_lock(self) -> None:
         self.sign_off()

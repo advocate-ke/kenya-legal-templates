@@ -33,6 +33,16 @@ The folder `README.md` carries the explanation: when to use, key clauses, Kenyan
 - Do not leave square brackets in a signed document; the README and the draft banner say so.
 - Use consistent field names across templates: `[[Party A legal name]]`, `[[Effective date]]`, `[[Governing law]]`.
 
+### Filled example (`example.yaml`)
+
+Every template has an `example.yaml` with a fictional value for each text placeholder, so readers can see how a completed document reads. advocates.ke shows it beside the blank template.
+
+- Use clearly fictional details: invented organisations (for example Mfano Technologies Limited), `.example` email domains, `+254 700 000 000`, `P.O. Box 00000-00100`, registration numbers such as `PVT-EXAMPLE01`. Never a real person, company, ID number or account.
+- A placeholder that is only a number (`[[3]]`) already holds the suggested figure and needs no entry.
+- Where one label repeats with different meanings (signature blocks), give a list; values fill the occurrences in order.
+- Keep the example consistent with the clauses and the law: dates in order, salaries and notice periods above statutory minimums.
+- The example is part of the reviewed text: changing it after sign-off breaks the review lock.
+
 ## Formatting
 
 - Markdown is the source of truth. Use `#` once for the document title, `##` for clause groups, and `###` sparingly.

@@ -55,7 +55,7 @@ A template moves from `draft` to `advocate_reviewed` only when:
 
 - a named advocate with a current LSK practising certificate has reviewed the full text;
 - the frontmatter records `reviewed_by`, `lsk_number`, `practice_year`, `reviewed_on` and `review_due`;
-- `reviewed_checksum` matches the body, README and legal metadata (run `python3 scripts/checksum.py templates/<slug>`);
+- `reviewed_checksum` matches the body, README, example and legal metadata (run `python3 scripts/checksum.py templates/<slug>`);
 - the reviewer has checked the statutes against the latest amendments.
 
 Reviewers should follow the checklist in [docs/review-process.md](docs/review-process.md).

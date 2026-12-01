@@ -152,24 +152,30 @@ def check_body(body: str) -> list[str]:
     return errors
 
 
-def review_digest(data: dict, body: str, readme: str) -> str:
-    """SHA-256 of everything the reviewer approved: body, README and legal metadata."""
+PLACEHOLDER = re.compile(r"\[\[(.+?)\]\]")
+NUMERIC = re.compile(r"^\d+(\.\d+)?$")
+
+
+def review_digest(data: dict, body: str, readme: str, example: str = "") -> str:
+    """SHA-256 of everything the reviewer approved: body, README, example and legal metadata."""
     locked = {field: data.get(field) for field in LOCKED_FIELDS}
     parts = [
         "body\n" + body.replace("\r\n", "\n"),
         "readme\n" + readme.replace("\r\n", "\n"),
         "metadata\n" + json.dumps(locked, sort_keys=True, ensure_ascii=False),
     ]
+    if example:
+        parts.append("example\n" + example.replace("\r\n", "\n"))
     return hashlib.sha256("\n\0\n".join(parts).encode("utf-8")).hexdigest()
 
 
-def check_checksum(data: dict, body: str, readme: str) -> list[str]:
+def check_checksum(data: dict, body: str, readme: str, example: str = "") -> list[str]:
     if data.get("review_status") != "advocate_reviewed":
         return []
-    if review_digest(data, body, readme) != data.get("reviewed_checksum"):
+    if review_digest(data, body, readme, example) != data.get("reviewed_checksum"):
         return [
             "reviewed text changed since the advocate signed off (template body, "
-            "README or legal metadata). Reset review_status to draft and re-review, "
+            "README, example or legal metadata). Reset review_status to draft and re-review, "
             "or record a new checksum with the reviewer's approval."
         ]
     return []
@@ -184,12 +190,53 @@ def check_readme(text: str) -> list[str]:
     ]
 
 
-def read_template(folder: Path) -> tuple[dict, str, str]:
-    """Frontmatter, body and README text for one template folder."""
+def read_template(folder: Path) -> tuple[dict, str, str, str]:
+    """Frontmatter, body, README and example text for one template folder."""
     data, body = split_frontmatter((folder / "template.md").read_text(encoding="utf-8"))
     readme_path = folder / "README.md"
     readme = readme_path.read_text(encoding="utf-8") if readme_path.exists() else ""
-    return data, body, readme
+    example_path = folder / "example.yaml"
+    example = example_path.read_text(encoding="utf-8") if example_path.exists() else ""
+    return data, body, readme, example
+
+
+def load_example(text: str) -> dict:
+    """The example map: placeholder label -> value, or a list filled in order of appearance."""
+    loaded = yaml.safe_load(text) if text else {}
+    if loaded is None:
+        return {}
+    if not isinstance(loaded, dict):
+        raise ValueError("example.yaml must be a mapping of placeholder to value")
+    return {str(key): value for key, value in loaded.items()}
+
+
+def check_example(body: str, example_text: str) -> list[str]:
+    """Every text placeholder needs a fictional example; numbers reuse their suggested figure."""
+    if not example_text:
+        return ["missing example.yaml (fictional details that show a completed document)"]
+    try:
+        example = load_example(example_text)
+    except (yaml.YAMLError, ValueError) as exc:
+        return [f"example.yaml: {exc}"]
+
+    occurrences: dict[str, int] = {}
+    for label in PLACEHOLDER.findall(body):
+        occurrences[label] = occurrences.get(label, 0) + 1
+
+    errors: list[str] = []
+    for label in occurrences:
+        if label not in example and not NUMERIC.match(label):
+            errors.append(f"example.yaml has no value for [[{label}]]")
+    for label, value in example.items():
+        if label not in occurrences:
+            errors.append(f"example.yaml value for [[{label}]] matches no placeholder")
+            continue
+        values = value if isinstance(value, list) else [value]
+        if not values or any(not isinstance(v, (str, int, float)) or str(v).strip() == "" for v in values):
+            errors.append(f"example.yaml value for [[{label}]] must be text or a list of text")
+        elif isinstance(value, list) and len(value) > occurrences[label]:
+            errors.append(f"example.yaml lists {len(value)} values for [[{label}]], which appears {occurrences[label]} times")
+    return errors
 
 
 def validate_all(
@@ -207,13 +254,14 @@ def validate_all(
             failures[folder.name] = ["missing template.md"]
             continue
         try:
-            data, body, readme = read_template(folder)
+            data, body, readme, example = read_template(folder)
         except Exception as exc:  # noqa: BLE001 - surface any parse error
             failures[folder.name] = [str(exc)]
             continue
         errors = check_required_fields(data, folder.name)
         errors += check_body(body)
-        errors += check_checksum(data, body, readme)
+        errors += check_checksum(data, body, readme, example)
+        errors += check_example(body, example)
         errors += check_readme(readme) if readme else ["missing README.md"]
         if data.get("review_status") == "advocate_reviewed":
             due = data.get("review_due")

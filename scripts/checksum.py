@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Print the review checksum for a template, for use in reviewed_checksum.
 
-The checksum covers the template body, its README and the legal metadata
+The checksum covers the template body, its README, its example and the legal metadata
 (statutes, summary, when_to_use, not_for, distribution and the section 34
 fields), so any of those changing after sign-off breaks the lock.
 
@@ -24,8 +24,7 @@ def main() -> int:
     folder = Path(sys.argv[1])
     if folder.name == "template.md":
         folder = folder.parent
-    data, body, readme = read_template(folder)
-    print(review_digest(data, body, readme))
+    print(review_digest(*read_template(folder)))
     return 0
 
 

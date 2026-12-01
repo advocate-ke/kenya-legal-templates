@@ -178,6 +178,18 @@ def add_cover_note(document: Document, data: dict, slug: str) -> None:
     document.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
 
+def example_for(folder: Path) -> dict:
+    """Fictional details from example.yaml, shown on the website's filled example."""
+    path = folder / "example.yaml"
+    if not path.exists():
+        return {}
+    loaded = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return {
+        str(key): [str(v) for v in value] if isinstance(value, list) else str(value)
+        for key, value in loaded.items()
+    }
+
+
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -348,6 +360,7 @@ def build(template_path: Path, slug: str) -> dict:
         "not_for": data.get("not_for"),
         "license": data["license"],
         "subcategory": data.get("subcategory"),
+        "example": example_for(template_path.parent),
         "when_to_use": data.get("when_to_use"),
         "markdown": f"{slug}.md",
         "docx": f"{slug}.docx",
