@@ -17,12 +17,12 @@ Do not use this template as a data processing agreement, an employee privacy not
 - **Scope and definitions** (clauses 1–2): who the controller is, what the policy covers.
 - **Data collected and sources** (clauses 3–4): identity, contact, account, transaction, device, usage, communications, marketing and recruitment data.
 - **Lawful bases** (clause 5): contract, consent, legal obligation, legitimate interests, vital interests and public interest, mapped to purposes.
-- **Sensitive data and children** (clauses 6–7): separate consent and parental consent.
+- **Sensitive data and children** (clauses 6–7): sections 44–46, section 49(1) safeguards for sensitive-data transfers, separate consent, best interests and age/consent verification for children.
 - **Sharing** (clause 8): processors, advisers, affiliates, authorities, acquirers, with a no-sale statement.
 - **Cross-border transfers** (clause 9): section 48 safeguards.
 - **Cookies and marketing** (clauses 10–11): consent and opt-out.
 - **Retention and security** (clauses 12–13): retention principles, 72-hour ODPC breach notification.
-- **Rights** (clause 14): access, correction, deletion, restriction, objection, portability, withdrawal and complaint.
+- **Rights** (clause 14): access, correction, deletion, restriction under section 34, objection, portability under section 38, withdrawal and complaint.
 - **Automated decisions** (clause 15): section 35 rights where applicable.
 - **Contact and complaints** (clauses 18–19): ODPC details.
 
@@ -31,11 +31,11 @@ Do not use this template as a data processing agreement, an employee privacy not
 - The Data Protection Act, 2019 applies to personal data processed in Kenya and to controllers and processors outside Kenya who process data of people in Kenya.
 - Registration with the Office of the Data Protection Commissioner may be required under the Data Protection (Registration of Data Controllers and Data Processors) Regulations, 2021. Check the thresholds and sector rules; do not assume an exemption.
 - Every processing activity needs a lawful basis under section 30. Consent must be freely given, specific, informed and unambiguous. For sensitive personal data, consent should be explicit.
-- A notice under section 27 must be given when data is collected. This policy is the public notice; you still need just-in-time notices at the point of collection.
+- A notice under section 29 must be given before data is collected. This policy is the public notice; you still need just-in-time notices at the point of collection.
 - Data subjects have the rights in section 26. Build a process to verify identity and respond within the statutory period.
-- A personal data breach must be notified to the ODPC within 72 hours where required. Notify affected individuals where the breach is likely to result in high risk.
-- Cross-border transfers need a section 48 mechanism. A vendor's standard terms are not enough on their own.
-- A processor must be engaged under a written contract that meets section 42. This policy is not that contract.
+- A personal data breach must be notified to the ODPC without delay and within 72 hours of awareness where section 43 requires it. Communicate to affected individuals in writing within a reasonably practical period where the breach creates a real risk of harm, subject to the statutory exceptions.
+- Cross-border transfers need a section 48 mechanism and the safeguards in regulations 40 to 48. For sensitive data, section 49(1) requires consent and confirmed safeguards. A vendor's standard terms are not enough on their own.
+- A processor must be engaged under a written contract that meets section 42(2)(b). This policy is not that contract.
 - Direct marketing requires prior consent under section 37, with an easy opt-out.
 - Children's data requires parental consent under section 33.
 - Automated decision-making has separate safeguards under section 35.
@@ -49,6 +49,7 @@ Do not use this template as a data processing agreement, an employee privacy not
 5. Appoint a Data Protection Officer if required, and record the ODPC registration number if registered.
 6. Review at least annually, and whenever you launch a feature, change a vendor or suffer a breach.
 7. Train staff on data subject requests and breach reporting.
+8. Screen high-risk processing for a data protection impact assessment under section 31 before it begins.
 
 ## Pitfalls
 

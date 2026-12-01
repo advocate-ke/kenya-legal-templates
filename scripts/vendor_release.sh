@@ -23,6 +23,11 @@ if [[ ! -f "$app/artisan" ]]; then
 fi
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
+if [[ "$tag" == "local" ]]; then
+  source_commit="$(git -C "$root" rev-parse HEAD 2>/dev/null || true)"
+else
+  source_commit="$(git -C "$root" rev-parse "${tag}^{commit}" 2>/dev/null || true)"
+fi
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 
@@ -35,12 +40,13 @@ fi
 
 dest="$app/resources/legal-templates"
 
-python3 - "$work" "$dest" "$tag" "$repo" <<'PY'
+python3 - "$work" "$dest" "$tag" "$repo" "$source_commit" <<'PY'
 import hashlib, json, shutil, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 work, dest, tag, repo = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3], sys.argv[4]
+source_commit = sys.argv[5] if len(sys.argv) > 5 else ""
 index = json.loads((work / "index.json").read_text(encoding="utf-8"))
 
 files = {}
@@ -61,6 +67,7 @@ for name in files:
 release = {
     "tag": tag,
     "repository": repo,
+    "source_commit": source_commit or None,
     "unreleased": tag == "local",
     "vendored_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     "files": dict(sorted(files.items())),

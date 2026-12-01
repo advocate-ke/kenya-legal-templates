@@ -1,0 +1,27 @@
+# Fictional details that show how a completed agreement reads. Not real
+# parties. Numeric placeholders reuse their suggested figure.
+Effective date: 1 February 2027
+Client legal name: Mfano Technologies Limited
+Client registration number: PVT-EXAMPLE01
+Client address: Mfano House, 4th Floor, Ngong Road, Nairobi
+Contractor legal name: Kito Studios Limited
+Contractor registration number: PVT-EXAMPLE03
+Contractor ID number: Not applicable (company)
+Contractor address: Kito House, 2nd Floor, Kilimani, Nairobi
+Client notice email: legal@mfano.example
+Contractor notice email: contracts@kito.example
+Name: [Amina Wanjiru, Brian Otieno]
+Title: [Director, Managing Director]
+Date: 1 February 2027
+services description: design and build a customer ordering web application, including a public catalogue and an admin dashboard
+deliverables: (a) signed-off design files by 15 March 2027; (b) a working staging application by 30 April 2027; (c) source code and deployment documentation by 15 May 2027
+fee amount: 850,000
+fee basis: fixed fee
+payment schedule: 30% on signing, 40% on staging acceptance, 30% on final acceptance
+expenses: none
+acceptance criteria: the application passes the agreed test checklist, loads in under three seconds on a standard 4G connection, and the source code builds without errors
+pre-existing IP: Kito's reusable component library, described in the annex to this agreement
+approved third-party materials: an open-source charting library licensed under MIT
+Witness name: [Fatuma Ali, Peter Mwangi]
+Witness title: [Advocate, Finance Director]
+Witness date: 1 February 2027

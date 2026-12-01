@@ -1,0 +1,48 @@
+# Fictional details that show how a completed statement of work reads. Not
+# real parties. Numeric placeholders reuse their suggested figure.
+Effective date: 1 March 2027
+Client legal name: Mfano Technologies Limited
+Client registration number: PVT-EXAMPLE01
+Client address: Mfano House, 4th Floor, Ngong Road, Nairobi
+Contractor legal name: Kito Studios Limited
+Contractor registration number: PVT-EXAMPLE03
+Contractor ID number: Not applicable (company)
+Contractor address: Kito House, 2nd Floor, Kilimani, Nairobi
+Master Agreement name: Independent Contractor Agreement
+Master Agreement date: 1 February 2027
+Project name: Customer ordering web application
+Project background: Mfano needs a public ordering site and an admin dashboard for its Nairobi retail customers.
+Project objectives: launch a working ordering flow, reduce phone orders, and give the operations team a dashboard.
+In-scope services: design, build, test and deploy the web application; integrate the payment provider; train two staff members.
+Out-of-scope items: native mobile apps, hardware, content writing, and ongoing maintenance after the 30-day warranty.
+Deliverable 1: signed-off design files by 15 March 2027
+Deliverable 2: a working staging application by 30 April 2027
+Deliverable 3: production deployment, source code and handover documentation by 15 May 2027
+Milestone 1: design sign-off, 15 March 2027
+Milestone 2: staging acceptance, 30 April 2027
+Milestone 3: production acceptance, 15 May 2027
+Completion date: 15 May 2027
+Acceptance review period: 5
+Correction period: 5
+Client dependency 1: brand assets and product photography by 22 March 2027
+Client dependency 2: payment provider credentials by 29 March 2027
+Client dependency 3: a staff member for testing and training by 15 April 2027
+Client approval period: 3
+Fee amount: 850,000
+Fee basis: fixed fee
+Payment schedule: 30% on signing, 40% on staging acceptance, 30% on production acceptance
+Expense budget: 0
+Termination notice: 14
+Breach cure period: 7
+Client project manager: Amina Wanjiru, Head of Operations
+Contractor project manager: Brian Otieno, Delivery Lead
+Reporting frequency: Friday
+Meeting frequency: Tuesday
+Escalation period: 5
+Client notice email: legal@mfano.example
+Contractor notice email: contracts@kito.example
+Name: [Amina Wanjiru, Brian Otieno]
+Title: [Head of Operations, Delivery Lead]
+Date: 1 March 2027
+Pre-existing IP: Kito's reusable component library
+Approved third-party materials: an open-source charting library licensed under MIT

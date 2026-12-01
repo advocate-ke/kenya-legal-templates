@@ -2,7 +2,7 @@
 
 Free, open-source legal templates drafted for Kenyan law. Every template is written in plain English, cites the relevant Kenyan statutes, and is reviewed by a named advocate before it is marked as reviewed.
 
-**Status: v0.1 — the three templates in this repository are drafts and have not yet been reviewed by an advocate. Do not rely on them until `review_status` is `advocate_reviewed`.**
+**Status: v0.1 — all ten templates in this repository are drafts and have not yet been reviewed by an advocate. The Starter Pack's three documents are the first review target. Do not rely on a template until its `review_status` is `advocate_reviewed`.**
 
 Inspired by [General Legal's legal-templates](https://github.com/General-Legal/legal-templates) (CC0). This project is independent and not affiliated with General Legal.
 
@@ -21,16 +21,33 @@ This repository is a small, curated, machine-readable corpus. Quality over volum
 
 ## Templates
 
-| Template | Category | Status |
-| --- | --- | --- |
-| [Mutual Non-Disclosure Agreement](templates/mutual-nda/) | Commercial | draft |
-| [Employment Contract (Permanent)](templates/employment-contract/) | Employment | draft |
-| [Privacy Policy (Kenya)](templates/privacy-policy-dpa/) | Privacy & Data | draft |
+| Template | Category | Pack | Status |
+| --- | --- | --- | --- |
+| [Mutual Non-Disclosure Agreement](templates/mutual-nda/) | Commercial | Starter, Freelancer | draft |
+| [Employment Contract (Permanent)](templates/employment-contract/) | Employment | Starter, First-Hire | draft |
+| [Privacy Policy (Kenya)](templates/privacy-policy-dpa/) | Privacy & Data | Starter, SaaS Launch | draft |
+| [Independent Contractor Agreement](templates/contractor-agreement/) | Commercial | Freelancer | draft |
+| [Statement of Work](templates/statement-of-work/) | Commercial | Freelancer | draft |
+| [Employment Offer Letter](templates/offer-letter/) | Employment | First-Hire | draft |
+| [Employee IP and Confidentiality Agreement](templates/employee-ip-nda/) | Employment | First-Hire | draft |
+| [Website and App Terms of Use](templates/terms-of-use/) | Commercial | SaaS Launch | draft |
+| [Data Processing Agreement](templates/data-processing-agreement/) | Privacy & Data | SaaS Launch | draft |
+| [Cookie Notice](templates/cookie-notice/) | Privacy & Data | SaaS Launch | draft |
+
+### Packs
+
+- **Starter Pack** — first NDA, employment contract and privacy policy.
+- **Freelancer Pack** — NDA, contractor agreement and statement of work.
+- **First-Hire Pack** — offer letter, employment contract and employee IP/confidentiality agreement.
+- **SaaS Launch Pack** — privacy policy, terms of use, data processing agreement and cookie notice.
+
+A pack is available on `advocates.ke/templates` only when every document in it is advocate-reviewed and downloadable. Until then it shows as "coming next".
 
 Each template folder contains:
 
 - `README.md` — when to use it, key clauses, Kenyan law notes, execution notes and pitfalls
 - `template.md` — the full text in LLM-friendly markdown, with `[[placeholders]]`
+- `example.yaml` — fictional details that show a completed document
 - a generated `.docx` in the `dist/` artifact
 
 ## How to use a template
@@ -58,7 +75,7 @@ The short version:
 
 - Do not paste text from a commercial template library. Every contribution must be original or licensed for reuse.
 - Use the `[[placeholder]]` convention and the frontmatter in `schema.json`.
-- A template only becomes `advocate_reviewed` after a named advocate with a current LSK number has reviewed it.
+- A template only becomes `advocate_reviewed` after a named advocate who is admitted, on the Roll and holds a current practising certificate has reviewed it.
 - Sign off your commits with `git commit -s`.
 
 ## For developers and AI tools
@@ -81,7 +98,7 @@ Machine-readable entry points:
 
 - Kenyan law only. No generic common-law filler.
 - Cite the Act and, where useful, the section.
-- State the review date and the reviewing advocate, with their LSK number and practising year.
+- State the review date and the reviewing advocate, with their LSK number, practising year and confirmation that they are on the Roll with a current practising certificate.
 - Lock the reviewed text with a checksum, so CI catches an unreviewed edit.
 - Record material statutory changes in the template's changelog.
 - Flag anything that must be prepared by an advocate under section 34 of the Advocates Act.

@@ -101,13 +101,13 @@ We use personal data to:
 
 ## 6. Sensitive personal data
 
-6.1 We collect sensitive personal data only where it is necessary, lawful and explained at the point of collection. For example, we may collect health data to provide an accessibility adjustment, or biometric data for identity verification.
+6.1 We collect sensitive personal data only where sections 44 to 46 of the DPA permit it, it is necessary, lawful and explained at the point of collection. For example, we may collect health data to provide an accessibility adjustment, or biometric data for identity verification. Where we transfer sensitive personal data outside Kenya, we obtain your consent and confirm appropriate safeguards under section 49(1) of the DPA.
 
 6.2 Where we rely on consent for sensitive personal data, we ask for it separately and clearly.
 
 ## 7. Children
 
-7.1 The Service is not directed to children under 18. We do not knowingly collect personal data from children without the consent of a parent or guardian as required by section 33 of the DPA.
+7.1 The Service is not directed to children under 18. We do not knowingly collect personal data from children without the consent of a parent or guardian as required by section 33 of the DPA. We consider the best interests of the child and use appropriate age and consent verification.
 
 7.2 If you believe we have collected a child's personal data without proper consent, contact us. We will delete it unless we are legally required to keep it.
 
@@ -115,7 +115,7 @@ We use personal data to:
 
 We may share personal data with:
 
-- **Service providers and processors** who host, maintain, secure, analyse or support the Service, including [[hosting provider]], [[payment provider]], [[email provider]], [[analytics provider]] and [[support platform]]. They process data on our instructions under a written contract that meets section 42 of the DPA.
+- **Service providers and processors** who host, maintain, secure, analyse or support the Service, including [[hosting provider]], [[payment provider]], [[email provider]], [[analytics provider]] and [[support platform]]. They process data on our instructions under a written contract that meets section 42(2)(b) of the DPA.
 - **Professional advisers**, such as advocates, auditors and insurers, where necessary and subject to confidentiality.
 - **Group companies and affiliates**, for internal administration and the purposes in clause 5.
 - **Regulators, courts, law enforcement and other authorities**, where required by law or necessary to protect rights, safety or the integrity of the Service.
@@ -126,7 +126,7 @@ We do not sell personal data.
 
 ## 9. Cross-border transfers
 
-9.1 Some of our service providers may process personal data outside Kenya. Where we transfer personal data out of Kenya, we rely on a mechanism permitted by section 48 of the DPA, such as an adequacy decision, your consent, a contract that protects the data, or another lawful safeguard.
+9.1 Some of our service providers may process personal data outside Kenya. Where we transfer personal data out of Kenya, we rely on a mechanism permitted by section 48 of the DPA and regulations 40 to 48 of the Data Protection (General) Regulations, 2021, such as an adequacy decision, your explicit consent after we tell you about the transfer risk, a contract that protects the data, or another lawful safeguard.
 
 9.2 You may contact us for more information about the safeguard used for a particular transfer.
 
@@ -158,7 +158,7 @@ We do not sell personal data.
 
 13.1 We use technical and organisational measures to protect personal data, including access controls, encryption in transit, secure storage, logging, staff confidentiality obligations and incident-response procedures.
 
-13.2 No method of transmission or storage is completely secure. If a personal data breach occurs, we will notify the Office of the Data Protection Commissioner within 72 hours where required by section 43 of the DPA, and notify affected data subjects without undue delay where the breach is likely to result in a high risk to their rights and freedoms.
+13.2 No method of transmission or storage is completely secure. If a personal data breach occurs, we will notify the Office of the Data Protection Commissioner without delay and within 72 hours of becoming aware where section 43 of the DPA requires it, and communicate to affected data subjects in writing within a reasonably practical period where the breach creates a real risk of harm, subject to the statutory exceptions.
 
 ## 14. Your rights
 
@@ -168,9 +168,9 @@ Subject to the DPA, you have the right to:
 - **access** the personal data we hold about you and receive a copy;
 - **request correction** of inaccurate or incomplete data;
 - **request deletion** of data we no longer have a lawful reason to keep;
-- **request restriction** of processing;
-- **object** to processing based on legitimate interests, or to direct marketing;
-- **data portability**, where the DPA applies;
+- **request restriction** of processing under section 34 of the DPA;
+- **object** to the processing of all or part of your personal data, including direct marketing;
+- **data portability**, where section 38 of the DPA applies;
 - **withdraw consent** at any time, without affecting processing that already took place; and
 - **complain** to the Office of the Data Protection Commissioner.
 
@@ -178,7 +178,7 @@ To exercise a right, contact us at [[privacy email]]. We may need to verify your
 
 ## 15. Automated decision-making
 
-15.1 We [[do / do not]] use automated decision-making that produces legal or similarly significant effects.
+15.1 We do not make solely automated decisions that produce legal or similarly significant effects unless section 35 of the DPA permits it. We [[do / do not]] use automated decision-making that produces legal or similarly significant effects.
 
 15.2 If we do, we will explain the logic, the significance and the envisaged consequences, and give you the right to request human intervention, express your view and contest the decision, as required by section 35 of the DPA.
 
@@ -192,11 +192,13 @@ We may update this policy from time to time. We will post the new version on thi
 
 ## 18. How to complain
 
-If you are unhappy with how we handle your personal data, contact us first at [[privacy email]]. You also have the right to complain to:
+You can contact us at [[privacy email]] if you are unhappy with how we handle your personal data. You do not have to contact us first: you may complain directly to:
 
 Office of the Data Protection Commissioner (ODPC)
 Nairobi, Kenya
 Website: https://www.odpc.go.ke
+
+You may also seek compensation under section 65 of the DPA.
 
 ## 19. Contact us
 

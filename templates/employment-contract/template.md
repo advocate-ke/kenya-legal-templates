@@ -47,11 +47,13 @@ each a "Party" and together the "Parties".
 
 1.4 The Employee's normal place of work is [[Place of work]]. The Employer may require the Employee to work at another location or remotely on a temporary basis, in line with its policies.
 
-1.5 The first [[3]] months are a probation period. During probation, either Party may terminate on [[7]] days' written notice. The Employer may extend probation once, with the Employee's written agreement, up to a maximum of twelve months. Confirmation is in writing.
+1.5 The first [[3]] months are a probation period. During probation, either Party may terminate on [[7]] days' written notice. The Employer may extend probation once, with the Employee's written agreement, by a further period of not more than six months, subject to the statutory maximum of twelve months in total. Confirmation is in writing.
 
 1.6 This Contract is permanent and continues until terminated in accordance with clause 6.
 
 1.7 The Employee confirms that they have disclosed any existing restrictive covenant, confidentiality obligation or conflict of interest that could affect their work for the Employer.
+
+1.8 The section 10 particulars required by the Employment Act, 2007 that are not set out above are recorded in Schedule 3.
 
 ## 2. Duties and standards
 
@@ -67,11 +69,13 @@ each a "Party" and together the "Parties".
 
 ## 3. Hours of work
 
-3.1 The Employee's normal working hours are [[Monday to Friday, 8:00 to 17:00]], with a [[1]] hour lunch break, totalling [[45]] hours per week.
+3.1 The Employee's normal working hours are [[Monday to Friday, 8:00 to 17:00]], with a [[1]] hour lunch break, totalling [[40]] hours per week.
 
-3.2 The Employer may require the Employee to work reasonable additional hours where necessary. Overtime is worked only with prior authorisation and is paid at [[rate]] or given as time off in lieu, subject to the Employment Act, 2007.
+3.2 The Employer may require the Employee to work reasonable additional hours where necessary. Overtime is worked only with prior authorisation and is paid at [[rate]] or the statutory minimum, whichever is higher, or given as time off in lieu where the law permits. Any applicable wage order or collective agreement applies.
 
 3.3 The Employee shall record their time in the manner the Employer requires.
+
+3.4 The Employee is entitled to at least one rest day in every period of seven days, in accordance with the Employment Act, 2007.
 
 ## 4. Remuneration and statutory deductions
 
@@ -87,33 +91,37 @@ each a "Party" and together the "Parties".
 
 4.6 Additional benefits: [[medical cover, group life, transport allowance, airtime, leave travel allowance, or "none"]]. Benefits are governed by the applicable policy or scheme rules.
 
+4.7 **Housing.** The Employer shall provide housing or pay a housing allowance in accordance with section 31 of the Employment Act, 2007. The current arrangement is: [[Housing arrangement]].
+
 ## 5. Leave and absence
 
-5.1 **Annual leave.** The Employee is entitled to [[21]] working days of paid annual leave in each leave year, exclusive of public holidays. Leave accrues monthly and is taken with the Employer's prior approval. The Employee may carry forward a maximum of [[5]] days into the next leave year.
+5.1 **Annual leave.** The Employee is entitled to [[21]] working days of paid annual leave in each leave year, exclusive of public holidays. Leave accrues monthly and is taken with the Employer's prior approval. Statutory annual leave that is not taken shall be carried forward or paid in accordance with sections 26 and 28(4) of the Employment Act, 2007. Any additional contractual leave may be carried forward up to [[5]] days.
 
 5.2 **Public holidays.** The Employee is entitled to all gazetted public holidays.
 
-5.3 **Sick leave.** After two consecutive months of service, the Employee is entitled to [[7]] days of sick leave on full pay and [[7]] days on half pay in each twelve-month period, subject to the statutory minimum. The Employee shall notify the Employer on the first day of absence and provide a medical certificate for absence exceeding [[2]] consecutive days.
+5.3 **Sick leave.** After two consecutive months of service, the Employee is entitled to [[7]] days of sick leave on full pay and [[7]] days on half pay in each twelve-month period, or any more favourable entitlement under an applicable wage order or collective agreement. The Employee shall notify the Employer on the first day of absence and provide a medical certificate for absence exceeding [[2]] consecutive days.
 
 5.4 **Maternity leave.** A female Employee is entitled to three months of maternity leave on full pay, subject to the statutory notice and medical evidence requirements. Her right to return to the same or an equivalent position is preserved.
 
 5.5 **Paternity leave.** A male Employee is entitled to two weeks of paternity leave on full pay, subject to the statutory conditions.
 
-5.6 **Compassionate leave.** The Employee may take up to [[3]] days of paid compassionate leave per year for the death or serious illness of an immediate family member, with notice and reasonable evidence.
+5.6 **Pre-adoptive leave.** The Employee is entitled to pre-adoptive leave as provided by the Employment Act, 2007.
 
-5.7 **Unauthorised absence.** Absence without approval or lawful excuse is unpaid and may be treated as a disciplinary matter.
+5.7 **Compassionate leave.** The Employee may take up to [[3]] days of paid compassionate leave per year for the death or serious illness of an immediate family member, with notice and reasonable evidence.
+
+5.8 **Unauthorised absence.** Absence without approval or lawful excuse is unpaid and may be treated as a disciplinary matter.
 
 ## 6. Termination
 
-6.1 Either Party may terminate this Contract by giving [[28]] days' written notice, or by paying salary in lieu of notice. The notice period shall not be less than the statutory minimum.
+6.1 Either Party may terminate this Contract by giving [[28]] days' written notice, or, where the law permits, by paying salary in lieu of notice. The notice period shall not be less than the statutory minimum.
 
-6.2 During probation, either Party may terminate on [[7]] days' written notice. Payment in lieu is permitted.
+6.2 During probation, either Party may terminate on [[7]] days' written notice. The Employer may pay seven days' wages in lieu of notice. The Employer shall follow a fair process before terminating during probation.
 
-6.3 The Employer may dismiss the Employee summarily for gross misconduct, including theft, fraud, violence, wilful disobedience of a lawful instruction, material breach of this Contract, or unauthorised disclosure of Confidential Information. Where practicable, the Employee shall be heard before dismissal.
+6.3 The Employer may dismiss the Employee summarily for gross misconduct, including theft, fraud, violence, wilful disobedience of a lawful instruction, material breach of this Contract, or unauthorised disclosure of Confidential Information. The Employer shall explain the reason and give the Employee an opportunity to be heard before dismissal, in accordance with section 41 of the Employment Act, 2007.
 
-6.4 The Employer may terminate for a fair reason, including capability, conduct or redundancy, following a fair procedure under sections 41 to 45 of the Employment Act, 2007.
+6.4 The Employer may terminate for a fair reason, including capability, conduct or redundancy. A redundancy shall follow section 40 of the Employment Act, 2007. Other terminations shall follow sections 41 to 45.
 
-6.5 On termination, the Employer shall pay salary to the last working day, accrued untaken leave, notice pay or salary in lieu, and any other statutory entitlement. Lawful deductions may be made for debts owed to the Employer, with the Employee's written consent or another lawful basis.
+6.5 On termination, the Employer shall pay salary to the last working day, accrued untaken leave, notice pay or salary in lieu where notice is not worked and the termination is not a lawful summary dismissal, and any other statutory entitlement. Lawful deductions may be made for debts owed to the Employer, with the Employee's written consent or another lawful basis.
 
 6.6 The Employee shall return all Employer property, keys, access cards, documents, devices and data on or before the last working day. The Employee shall not retain copies of Confidential Information.
 
@@ -131,15 +139,19 @@ each a "Party" and together the "Parties".
 
 ## 8. Intellectual property
 
-8.1 All intellectual property created by the Employee in the course of employment, using the Employer's time, equipment, facilities or information, belongs to the Employer.
+8.1 All intellectual property created by the Employee in the course of employment or using the Employer's time, equipment, facilities or information belongs to the Employer.
 
-8.2 The Employee assigns to the Employer all present and future rights in that intellectual property, including copyright, design rights, patents, trade marks and database rights, and waives moral rights to the extent permitted by law.
+8.2 The Employee assigns to the Employer all present and future rights in that intellectual property, including copyright, design rights, patents, trade marks and all other intellectual property rights. Moral rights are addressed in clause 8.6.
 
-8.3 The Employee shall execute any document and do anything reasonably necessary to perfect, register or enforce the Employer's rights, at the Employer's cost.
+8.3 The Employee shall execute any document and do anything reasonably necessary to perfect, register or record the Employer's rights, including at the Kenya Copyright Board and the Kenya Industrial Property Institute, at the Employer's cost.
 
-8.4 Pre-existing intellectual property owned by the Employee is listed in Schedule 2. The Employee grants the Employer a non-exclusive, royalty-free licence to use it to the extent it is incorporated into the Employee's work.
+8.4 Pre-existing intellectual property owned by the Employee is listed in Schedule 2. The Employee grants the Employer a non-exclusive, royalty-free, transferable licence to use it for as long as the Employer uses the work product, to the extent it is incorporated into the Employee's work.
 
 8.5 The Employee warrants that their work will not infringe a third party's intellectual property, and shall promptly notify the Employer of any claim.
+
+8.6 **Moral rights.** The Parties acknowledge that moral rights under section 32 of the Copyright Act, 2001 are not transmissible during the Employee's lifetime. To the extent the law permits, the Employee consents to the Employer modifying, adapting and commercialising the work product and shall not assert moral rights in a way that prevents the Employer from exercising the assigned rights.
+
+8.7 **Inventions.** Nothing in this clause removes the Employee's right to equitable remuneration under section 32 of the Industrial Property Act, 2001, including where the Employee's duties did not require inventive activity but the invention was made using the Employer's data or means, or where the invention is of exceptional importance.
 
 ## 9. Restrictive covenants
 
@@ -150,7 +162,7 @@ each a "Party" and together the "Parties".
 - solicit or attempt to solicit any client or customer with whom the Employee dealt, or whose confidential information the Employee had access to, in the [[12]] months before termination; or
 - solicit or induce any senior employee of the Employer with whom the Employee worked to leave their employment.
 
-9.3 The Parties agree that these restrictions are reasonable in scope, duration and geography to protect the Employer's legitimate business interests. If a court or tribunal finds a restriction unenforceable as drafted, it shall be reduced to the minimum scope necessary to make it enforceable.
+9.3 The Parties agree that these restrictions are reasonable in scope, duration and geography to protect the Employer's legitimate business interests. If a court or tribunal finds a restriction unenforceable, the Parties shall negotiate in good faith a narrower restriction that achieves the legitimate purpose. The rest of this Contract continues.
 
 9.4 This clause does not prevent the Employee from holding a passive investment of less than [[5]] per cent in a listed company.
 
@@ -158,7 +170,7 @@ each a "Party" and together the "Parties".
 
 10.1 The Employer processes the Employee's personal data for recruitment, payroll, statutory compliance, benefits, security, performance management, and other legitimate human-resource purposes, in accordance with the Data Protection Act, 2019 and its privacy notices.
 
-10.2 The Employee consents to that processing, including transfer to the Employer's affiliates and service providers under appropriate safeguards.
+10.2 The Employer processes the Employee's personal data on the basis of the employment contract, its legal obligations and its legitimate interests, and seeks consent only where required. Transfers outside Kenya are made under a lawful mechanism under section 48 of the Data Protection Act, 2019 and the Data Protection (General) Regulations, 2021.
 
 10.3 The Employee may exercise their rights under the Data Protection Act, 2019, including access, correction, objection and deletion where applicable, by contacting [[HR contact or Data Protection Officer]].
 
@@ -172,7 +184,7 @@ each a "Party" and together the "Parties".
 
 11.3 The Employer shall provide a safe working environment in accordance with the Occupational Safety and Health Act, 2007. The Employee shall follow safety instructions and report hazards.
 
-11.4 Grievances and disciplinary matters shall be handled under the Employer's procedures and the Employment Act, 2007.
+11.4 Grievances and disciplinary matters shall be handled under the Employer's written procedures and the Employment Act, 2007. An Employer with fifty or more employees shall include the contact and application procedure required by section 12(1) of the Employment Act, 2007 and make the procedure accessible to employees.
 
 ## 12. General
 
@@ -184,17 +196,17 @@ each a "Party" and together the "Parties".
 
 12.4 **Severability.** If a provision is unenforceable, it is severed and the rest continues.
 
-12.5 **Assignment.** The Employee may not assign this Contract. The Employer may assign it to a successor in a merger, reorganisation or sale of the business, on written notice.
+12.5 **Assignment.** The Employee may not assign this Contract. The Employer may assign it to a successor in a merger, reorganisation or sale of the business, provided the successor assumes the Employer's obligations and the Employee is notified in writing.
 
 12.6 **Notices.** Notices must be in writing and delivered to the addresses above or to [[Employer notice email]] and [[Employee email]], with confirmation of receipt.
 
-12.7 **Governing law and disputes.** This Contract is governed by the laws of Kenya. The Employment and Labour Relations Court has jurisdiction over employment disputes. Nothing in this Contract prevents either Party from referring a dispute to that Court or to a lawful alternative dispute-resolution process.
+12.7 **Governing law and disputes.** This Contract is governed by the laws of Kenya. The Employment and Labour Relations Court, and magistrates duly designated under the Employment and Labour Relations Court Act, 2011, have jurisdiction over employment disputes. Nothing in this Contract prevents either Party from referring a dispute to that Court, a designated magistrate, or a lawful alternative dispute-resolution process.
 
-12.8 **Counterparts and electronic signature.** This Contract may be signed in counterparts and by electronic signature in accordance with Kenyan law.
+12.8 **Counterparts and electronic signature.** This Contract may be signed in counterparts and by advanced electronic signature in accordance with the Kenya Information and Communications Act (Cap. 411A).
 
-12.9 **Language.** This Contract is in English. A Kiswahili translation is for convenience only; the English text prevails.
+12.9 **Language.** This Contract is in English. A Kiswahili translation is for convenience only; the English text prevails. The Employer shall explain the terms to the Employee in a language the Employee understands.
 
-12.10 **Acknowledgment.** The Employee confirms that they have read and understood this Contract, received a copy, and had the opportunity to seek independent legal advice.
+12.10 **Acknowledgment.** The Employee confirms that they have read and understood this Contract, received a copy, had the terms explained in a language they understand, and had the opportunity to seek independent legal advice.
 
 ## 13. Signatures
 
@@ -203,6 +215,14 @@ Signed for and on behalf of **[[Employer legal name]]**:
 Name: [[Name]]
 
 Title: [[Title]]
+
+Signature: ______________________
+
+Date: [[Date]]
+
+Witness or second authorised signatory for the Employer:
+
+Name: [[Employer witness name]]
 
 Signature: ______________________
 
@@ -239,3 +259,14 @@ The Employer may add reasonable duties consistent with the role.
 The Employee claims ownership of the following intellectual property created before employment, or outside the course of employment:
 
 - [[Description, or "None"]]
+
+
+## Schedule 3 — Section 10 particulars
+
+- **Age:** [[Employee age]]
+- **Sex:** [[Employee sex]]
+- **Permanent address:** [[Employee permanent address]]
+- **Continuous employment began on:** [[Continuous service date]]
+- **Collective agreement:** [[Collective agreement]]
+- **Pension scheme:** [[Pension scheme]]
+- **Housing arrangement:** [[Housing arrangement]]

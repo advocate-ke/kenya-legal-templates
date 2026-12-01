@@ -2,6 +2,8 @@
 
 A template is only useful if a Kenyan advocate will put their name to it. The review is the product.
 
+Read [legal-verification.md](legal-verification.md) before starting a review. It records what has been checked against primary sources and what remains open.
+
 ## Roles
 
 - **Drafter** — prepares the template and the folder README.

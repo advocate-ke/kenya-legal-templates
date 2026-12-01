@@ -2,28 +2,43 @@
 
 The corpus grows by demand, not by volume. The categories below come from an internal analysis of 1,611 Kenyan documents that people actually search for. The counts are a demand signal, not a target.
 
+## Content complete (drafts)
+
+The first ten templates are drafted and cover all four launch packs:
+
+- [x] Mutual Non-Disclosure Agreement
+- [x] Employment Contract, permanent
+- [x] Privacy Policy under the Data Protection Act, 2019
+- [x] Independent Contractor Agreement
+- [x] Statement of Work
+- [x] Employment Offer Letter
+- [x] Employee IP and Confidentiality Agreement
+- [x] Website and App Terms of Use
+- [x] Data Processing Agreement
+- [x] Cookie Notice
+
+They are all `draft`. The next gate is advocate review.
+
 ## Now (v0.1)
 
-- [x] Mutual Non-Disclosure Agreement (draft)
-- [x] Employment Contract, permanent (draft)
-- [x] Privacy Policy under the Data Protection Act, 2019 (draft)
-- [ ] Advocate review of all three
+- [ ] Advocate review of the first pack (Starter)
 - [ ] Public page on advocates.ke with downloads and search
+- [ ] Replace the remaining "coming next" pack pages as each pack is reviewed
 
 ## Next (v0.2) — highest-demand commercial and employment documents
 
 Employment and HR is the largest demand category. Commercial contracts are second.
 
-- Offer letter (permanent and fixed-term)
-- Fixed-term employment contract
-- Independent contractor / consultancy agreement
-- Statement of work
-- Employee handbook outline
-- Disciplinary notice and hearing invitation
-- Termination letter and certificate of service
-- Leave policy and leave application
-- Warning letter (first and final)
-- Mutual NDA variants: one-way, employee, contractor
+- [x] Offer letter, permanent
+- [ ] Fixed-term employment contract
+- [x] Independent contractor / consultancy agreement
+- [x] Statement of work
+- [ ] Employee handbook outline
+- [ ] Disciplinary notice and hearing invitation
+- [ ] Termination letter and certificate of service
+- [ ] Leave policy and leave application
+- [ ] Warning letter (first and final)
+- [ ] Mutual NDA variants: one-way, employee, contractor
 
 Commercial:
 
@@ -56,12 +71,13 @@ Corporate:
 
 Privacy and data:
 
-- Data processing agreement (controller–processor)
-- Cookie notice
-- Employee privacy notice
-- Consent form
-- Data subject request form
-- Data breach notification pack
+- [x] Data processing agreement (controller–processor)
+- [x] Cookie notice
+- [x] Terms of use
+- [ ] Employee privacy notice
+- [ ] Consent form
+- [ ] Data subject request form
+- [ ] Data breach notification pack
 
 ## Route to an advocate
 

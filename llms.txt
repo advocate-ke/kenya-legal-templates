@@ -9,11 +9,26 @@ Every template lists its Kenyan statutes, last updated date and review status. C
 - [Mutual Non-Disclosure Agreement](https://advocates.ke/templates/mutual-nda): two-way NDA for exploring a business relationship, governed by Kenyan law.
 - [Employment Contract (Permanent)](https://advocates.ke/templates/employment-contract): permanent employment contract aligned with the Employment Act, 2007 and current statutory deductions.
 - [Privacy Policy (Kenya)](https://advocates.ke/templates/privacy-policy-dpa): privacy policy for websites and apps under the Data Protection Act, 2019.
+- [Independent Contractor Agreement](https://advocates.ke/templates/contractor-agreement): engage a freelancer or consultant with clear scope, tax, IP and confidentiality terms.
+- [Statement of Work](https://advocates.ke/templates/statement-of-work): scope, deliverables, milestones, acceptance and change control for a project.
+- [Employment Offer Letter](https://advocates.ke/templates/offer-letter): conditional job offer before the full employment contract.
+- [Employee IP and Confidentiality Agreement](https://advocates.ke/templates/employee-ip-nda): assign work product and protect confidential information.
+- [Website and App Terms of Use](https://advocates.ke/templates/terms-of-use): rules for accounts, acceptable use, payments, liability and disputes.
+- [Data Processing Agreement](https://advocates.ke/templates/data-processing-agreement): controller and processor duties under the Data Protection Act, 2019.
+- [Cookie Notice](https://advocates.ke/templates/cookie-notice): cookie categories, consent, third parties and preferences.
+
+## Packs
+
+- [Starter Pack](https://advocates.ke/templates/packs/starter): NDA, employment contract and privacy policy.
+- [Freelancer Pack](https://advocates.ke/templates/packs/freelancer): NDA, contractor agreement and statement of work.
+- [First-Hire Pack](https://advocates.ke/templates/packs/first-hire): offer letter, employment contract and employee IP/confidentiality agreement.
+- [SaaS Launch Pack](https://advocates.ke/templates/packs/saas-launch): privacy policy, terms of use, data processing agreement and cookie notice.
 
 ## Documentation
 
 - [Editorial standards](https://advocates.ke/templates/docs/editorial-standards): drafting rules and structure.
 - [Review process](https://advocates.ke/templates/docs/review-process): how a template becomes advocate-reviewed.
+- [Legal verification notes](https://advocates.ke/templates/docs/legal-verification): sources, verified points and open items.
 - [Roadmap](https://advocates.ke/templates/docs/roadmap): what is planned next.
 
 ## Notes

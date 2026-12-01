@@ -1,0 +1,36 @@
+# Fictional details that show how a completed agreement reads. Not real
+# organisations. Numeric placeholders reuse their suggested figure.
+Effective date: 1 February 2027
+Controller legal name: Mfano Technologies Limited
+Controller registration number: PVT-EXAMPLE01
+Controller address: Mfano House, 4th Floor, Ngong Road, Nairobi
+Processor legal name: Anga Cloud Limited
+Processor registration number: PVT-EXAMPLE04
+Processor address: Anga Data Centre, Ruaraka, Nairobi
+Services description: managed cloud hosting and backup services for the Mfano ordering platform
+Sub-processor notice: 30
+Audit frequency: 12
+Audit notice: 14
+Deletion period: 30
+Liability cap: 2,000,000
+Breach cure period: 14
+Controller contact email: privacy@mfano.example
+Processor contact email: dpo@anga.example
+Name: [Amina Wanjiru, Peter Mwangi]
+Title: [Director, Chief Technology Officer]
+Date: 1 February 2027
+Processing subject matter: hosting and backup of customer account and order data
+Processing duration: the term of the hosting agreement
+Processing purpose: to host, back up and support the Mfano ordering platform
+Personal data categories: names, contact details, account identifiers, order history and support messages
+Data subject categories: Mfano customers and Mfano support staff
+Controller ODPC registration number: ODPC/CTRL/EXAMPLE-01
+Processor ODPC registration number: ODPC/PROC/EXAMPLE-02
+Sub-processors: Anga Backup Services Limited (Kenya) for encrypted backups
+Transfer countries: Kenya only; no transfer outside Kenya
+Transfer safeguards: not applicable
+Security measure 1: role-based access control and multi-factor authentication for administrative access
+Security measure 2: encryption at rest and in transit
+Security measure 3: daily encrypted backups retained for 30 days
+Security measure 4: logging, monitoring and a tested incident-response plan
+Backup deletion period: 90
