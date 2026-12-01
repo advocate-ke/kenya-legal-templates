@@ -1,5 +1,8 @@
 ---
 title: "Privacy Policy (Kenya, Data Protection Act 2019)"
+display_title: "Privacy policy"
+short_description: "Explain how your business handles personal data."
+search_terms: ["data protection", "personal data", "website privacy", "app privacy", "privacy notice", "ODPC"]
 slug: "privacy-policy-dpa"
 category: "Privacy & Data"
 subcategory: "Policies"

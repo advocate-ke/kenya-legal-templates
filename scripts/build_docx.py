@@ -342,6 +342,9 @@ def build(template_path: Path, slug: str) -> dict:
     return {
         "slug": slug,
         "title": data["title"],
+        "display_title": data.get("display_title", data["title"]),
+        "short_description": data.get("short_description", data["summary"]),
+        "search_terms": data.get("search_terms", []),
         "category": data["category"],
         "summary": data["summary"],
         "statutes": data["statutes"],

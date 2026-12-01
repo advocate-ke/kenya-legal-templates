@@ -19,6 +19,18 @@
     "summary"
   ],
   "properties": {
+    "display_title": {
+      "description": "Short label used in the library, not the document title.",
+      "type": "string", "minLength": 1, "maxLength": 80
+    },
+    "short_description": {
+      "type": "string", "minLength": 1, "maxLength": 160
+    },
+    "search_terms": {
+      "description": "Common names and situations that should find this template.",
+      "type": "array", "maxItems": 30, "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 100 }
+    },
     "title": {
       "type": "string",
       "minLength": 3
@@ -91,7 +103,7 @@
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
     },
     "reviewed_checksum": {
-      "description": "SHA-256 of the body after frontmatter, recorded at review.",
+      "description": "SHA-256 of the body, README, example and locked metadata, recorded at review.",
       "type": "string",
       "pattern": "^[a-f0-9]{64}$"
     },

@@ -94,6 +94,9 @@ class GateTest(unittest.TestCase):
             ("summary", '"A different promise about what this document does for you."'),
             ("distribution", '"guide_only"'),
             ("version", '"0.2.0"'),
+            ("display_title", '"Another name"'),
+            ("short_description", '"Another purpose."'),
+            ("search_terms", '["another use"]'),
         ):
             with self.subTest(field=field):
                 self.tearDown()
@@ -107,6 +110,13 @@ class GateTest(unittest.TestCase):
         example = self.folder / "example.yaml"
         example.write_text(example.read_text(encoding="utf-8").replace("Pamoja Logistics Limited", "Another Party Limited"), encoding="utf-8")
         self.assert_lock_broken()
+
+    def test_search_metadata_rejects_malformed_values(self) -> None:
+        self.set_field("search_terms", '"not a list"')
+        self.assertTrue(any("search_terms must be a list" in error for error in self.failures()))
+        self.set_field("search_terms", '[""]')
+        self.set_field("display_title", '""')
+        self.assertTrue(any("display_title must be non-empty" in error for error in self.failures()))
 
     def test_every_text_placeholder_needs_an_example(self) -> None:
         example = self.folder / "example.yaml"

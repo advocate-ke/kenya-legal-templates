@@ -105,6 +105,11 @@ Do not describe the review as “independent” on the site. Say “Reviewed by 
 
 ## Statutory watch
 
+The optional discovery fields `display_title`, `short_description` and
+`search_terms` also form part of the review checksum. They must describe the
+template's actual scope; the website does not maintain a separate hard-coded
+list of marketing names or aliases.
+
 Review the corpus at least every 12 months, and immediately after:
 
 - the Finance Act and any tax or levy changes

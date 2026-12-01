@@ -1,5 +1,8 @@
 ---
 title: "Mutual Non-Disclosure Agreement (Kenya)"
+display_title: "Mutual NDA"
+short_description: "Protect information shared between two businesses."
+search_terms: ["NDA", "non disclosure", "confidentiality", "business secrets", "share confidential information"]
 slug: "mutual-nda"
 category: "Commercial"
 subcategory: "Confidentiality"

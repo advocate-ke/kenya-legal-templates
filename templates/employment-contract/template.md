@@ -1,5 +1,8 @@
 ---
 title: "Employment Contract (Permanent, Kenya)"
+display_title: "Employment contract"
+short_description: "Set out an employee's role, pay and working terms."
+search_terms: ["first employee", "first hire", "hiring", "employment agreement", "staff contract", "job contract"]
 slug: "employment-contract"
 category: "Employment"
 subcategory: "Contracts"

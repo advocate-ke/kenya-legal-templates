@@ -28,6 +28,9 @@ PRACTICE_YEAR_RE = re.compile(r"^\d{4}$")
 # reviewed template must break the lock, exactly like an edit to the clauses.
 LOCKED_FIELDS = (
     "title",
+    "display_title",
+    "short_description",
+    "search_terms",
     "category",
     "subcategory",
     "jurisdiction",
@@ -96,6 +99,18 @@ def check_required_fields(data: dict, slug: str) -> list[str]:
         errors.append("updated must be a valid YYYY-MM-DD date")
     if not isinstance(data.get("statutes"), list) or not data["statutes"]:
         errors.append("statutes must be a non-empty list")
+    for field, limit in (("display_title", 80), ("short_description", 160)):
+        if field in data and (
+            not isinstance(data[field], str) or not data[field].strip() or len(data[field]) > limit
+        ):
+            errors.append(f"{field} must be non-empty text up to {limit} characters")
+    terms = data.get("search_terms", [])
+    if not isinstance(terms, list) or len(terms) > 30 or any(
+        not isinstance(term, str) or not term.strip() or len(term) > 100 for term in terms
+    ):
+        errors.append("search_terms must be a list of up to 30 non-empty phrases (100 characters each)")
+    elif len(terms) != len(set(terms)):
+        errors.append("search_terms must be unique")
 
     if data.get("review_status") == "advocate_reviewed":
         for field in (

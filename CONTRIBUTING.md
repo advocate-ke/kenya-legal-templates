@@ -51,6 +51,11 @@ python scripts/build_docx.py
 
 ## Review and status
 
+Optional `display_title`, `short_description` and `search_terms` in frontmatter
+control the library's labels and search aliases. Use ordinary names and
+situations, not keyword stuffing. They are included in the review checksum.
+The full `title` and template body remain the legal document.
+
 A template moves from `draft` to `advocate_reviewed` only when:
 
 - a named advocate with a current LSK practising certificate has reviewed the full text;
