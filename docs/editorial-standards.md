@@ -79,6 +79,16 @@ Every template must address, where relevant:
 - A substantive legal change bumps the minor version. Typos and formatting bump the patch.
 - Every substantive change updates `updated` and, for reviewed templates, returns `review_status` to `draft` until the reviewer signs off again with a new `reviewed_on`, `review_due` and `reviewed_checksum`.
 
+## Starter templates and high-risk documents
+
+- A `starter` template keeps the exact notice block at the top of `template.md`:
+
+  `> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find`
+
+- The build removes that notice from the Word body because the cover page and banner carry it. The `.md` asset keeps it.
+- A reviewed template must remove the starter notice before sign-off. The validator rejects a reviewed template that still contains it.
+- `high_risk: true` covers founder, shareholder, ESOP, term-sheet and similar documents. A high-risk template is `guide_only` unless it is `advocate_reviewed`, `high_risk_cleared: true` and has a `high_risk_clearance_ref`.
+
 ## Distribution and section 34
 
 - `distribution: download` means the document is safe to download and fill without an advocate. Use it for commercial, employment and data-protection documents that are not restricted by section 34 of the Advocates Act.

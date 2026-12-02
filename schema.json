@@ -123,6 +123,16 @@
       "description": "The exact scope cleared by the written advice, for example 'residential, short fixed term, unregistered'. The template's not_for must mirror it.",
       "type": "string"
     },
+    "high_risk": {
+      "description": "Founder, shareholder, ESOP, term-sheet and similar documents that stay guide-only until a named advocate clears them.",
+      "type": "boolean"
+    },
+    "high_risk_cleared": {
+      "type": "boolean"
+    },
+    "high_risk_clearance_ref": {
+      "type": "string"
+    },
     "license": {
       "const": "CC0-1.0"
     },
@@ -172,6 +182,22 @@
         ],
         "properties": {
           "section_34_cleared": { "const": true }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "high_risk": { "const": true },
+          "distribution": { "const": "download" }
+        },
+        "required": ["high_risk", "distribution"]
+      },
+      "then": {
+        "required": ["review_status", "high_risk_cleared", "high_risk_clearance_ref"],
+        "properties": {
+          "review_status": { "const": "advocate_reviewed" },
+          "high_risk_cleared": { "const": true }
         }
       }
     }

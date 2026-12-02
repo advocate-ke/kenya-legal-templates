@@ -36,6 +36,7 @@ BULLET = re.compile(r"^[-*]\s+(.*)$")
 NUMBERED = re.compile(r"^\d+\.\s+(.*)$")
 RULE = re.compile(r"^-{3,}\s*$")
 SITE = "advocates.ke/templates"
+ADVOCATES_DIRECTORY = "https://advocates.ke/find"
 
 
 def split_frontmatter(text: str) -> tuple[dict, str]:
@@ -157,7 +158,7 @@ def starter_cover_note_lines(data: dict, slug: str) -> list[str]:
         "It is a starting point, not legal advice. It may not fit your facts or the current law. "
         "Using it does not create an advocate–client relationship with advocates.ke.",
         "Have a Kenyan advocate review and adapt it before you sign or rely on it.",
-        f"Find an advocate: {SITE}.",
+        f"Find an advocate: {ADVOCATES_DIRECTORY}.",
         "Released under CC0 1.0.",
     ]
 
@@ -258,6 +259,11 @@ def build(template_path: Path, slug: str) -> dict:
         add_cover_note(document, data, slug, starter=starter)
 
     lines = body.splitlines()
+    if data.get("review_status") in ("starter", "advocate_reviewed"):
+        lines = [
+            line for line in lines
+            if not line.startswith("> **Starter template — not reviewed by an advocate.**")
+        ]
     title_seen = False
     paragraph_buffer: list[str] = []
 
@@ -393,6 +399,7 @@ def build(template_path: Path, slug: str) -> dict:
         "distribution": data["distribution"],
         "section_34_cleared": data.get("section_34_cleared", False),
         "section_34_scope": data.get("section_34_scope"),
+        "high_risk": data.get("high_risk", False),
         "not_for": data.get("not_for"),
         "license": data["license"],
         "subcategory": data.get("subcategory"),
@@ -409,16 +416,26 @@ def build(template_path: Path, slug: str) -> dict:
     }
 
 
+def release_included(data: dict, include_drafts: bool = False) -> bool:
+    """Drafts never ship in a release; local preview builds can opt in."""
+    return include_drafts or data.get("review_status") != "draft"
+
+
 def main() -> int:
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
 
+    include_drafts = "--include-drafts" in sys.argv[1:]
     index = []
     for folder in sorted(p for p in TEMPLATES.iterdir() if p.is_dir()):
         template_path = folder / "template.md"
         if not template_path.exists():
             print(f"skip {folder.name}: no template.md", file=sys.stderr)
+            continue
+        data, _ = split_frontmatter(template_path.read_text(encoding="utf-8"))
+        if not release_included(data, include_drafts):
+            print(f"skip {folder.name}: draft (use --include-drafts for a local preview)")
             continue
         index.append(build(template_path, folder.name))
         print(f"built {folder.name}")

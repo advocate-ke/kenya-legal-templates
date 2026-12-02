@@ -16,7 +16,7 @@ statutes:
   - "Copyright Act, 2001"
   - "Industrial Property Act, 2001"
   - "Kenya Information and Communications Act (Cap. 411A)"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -25,6 +25,8 @@ summary: "Agreement for a Kenyan business to engage an independent contractor, c
 when_to_use: "Use when engaging a freelancer, consultant or contractor who runs their own business and is not an employee."
 not_for: "Not for employees, casual workers, interns or anyone the business controls like an employee. Use the employment contract for employees."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # INDEPENDENT CONTRACTOR AGREEMENT
 

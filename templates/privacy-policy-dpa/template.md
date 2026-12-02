@@ -13,8 +13,8 @@ statutes:
   - "Data Protection (General) Regulations, 2021"
   - "Data Protection (Registration of Data Controllers and Data Processors) Regulations, 2021"
   - "Data Protection (Complaints Handling and Enforcement Procedures) Regulations, 2021"
-version: "0.1.0"
-updated: "2026-11-30"
+version: "0.2.0"
+updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
@@ -22,6 +22,8 @@ summary: "Privacy policy for a Kenyan website or app, covering collection, lawfu
 when_to_use: "Use for a website, app or online service that collects personal data from people in Kenya and needs a public privacy notice."
 not_for: "Not a data processing agreement, an employee privacy notice, a cookie banner, or a sector-specific notice for health, financial or children's services."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # PRIVACY POLICY (KENYA)
 

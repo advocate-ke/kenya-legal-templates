@@ -14,7 +14,7 @@ statutes:
   - "Data Protection Act, 2019"
   - "Copyright Act, 2001"
   - "Kenya Information and Communications Act (Cap. 411A)"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -23,6 +23,8 @@ summary: "A statement of work for a Kenyan project, covering scope, deliverables
 when_to_use: "Use with a contractor, consultancy or services agreement to define a specific project."
 not_for: "Not a substitute for the main services agreement. Use it as a schedule to a master agreement, or with the contractor agreement."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # STATEMENT OF WORK
 

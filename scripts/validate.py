@@ -44,6 +44,15 @@ LOCKED_FIELDS = (
     "section_34_cleared",
     "section_34_clearance_ref",
     "section_34_scope",
+    "high_risk",
+    "high_risk_cleared",
+    "high_risk_clearance_ref",
+)
+
+STARTER_NOTICE = (
+    "> **Starter template — not reviewed by an advocate.** This is a starting point, "
+    "not legal advice. Have a Kenyan advocate review and adapt it before you use it. "
+    "Find an advocate: https://advocates.ke/find"
 )
 
 REQUIRED_SECTIONS = [
@@ -137,6 +146,16 @@ def check_required_fields(data: dict, slug: str) -> list[str]:
         if not CHECKSUM_RE.match(str(data.get("reviewed_checksum", ""))):
             errors.append("reviewed_checksum must be a SHA-256 hex digest")
 
+    if data.get("high_risk") is True and data.get("distribution") == "download":
+        if data.get("review_status") != "advocate_reviewed":
+            errors.append(
+                "high-risk downloads must be advocate_reviewed and cleared"
+            )
+        if data.get("high_risk_cleared") is not True:
+            errors.append("high-risk downloads need high_risk_cleared: true")
+        if not data.get("high_risk_clearance_ref"):
+            errors.append("high-risk downloads need high_risk_clearance_ref")
+
     if (
         data.get("distribution") == "download"
         and data.get("category") in RESTRICTED_CATEGORIES
@@ -157,6 +176,16 @@ def check_required_fields(data: dict, slug: str) -> list[str]:
                 )
 
     return errors
+
+
+def check_notice(data: dict, body: str) -> list[str]:
+    """The starter notice is mandatory for starters and forbidden after review."""
+    status = data.get("review_status")
+    if status == "starter" and STARTER_NOTICE not in body:
+        return ["starter template is missing the not-reviewed notice block"]
+    if status == "advocate_reviewed" and STARTER_NOTICE in body:
+        return ["reviewed template still contains the starter notice; remove it before sign-off"]
+    return []
 
 
 def check_body(body: str) -> list[str]:
@@ -279,6 +308,7 @@ def validate_all(
             failures[folder.name] = [str(exc)]
             continue
         errors = check_required_fields(data, folder.name)
+        errors += check_notice(data, body)
         errors += check_body(body)
         errors += check_checksum(data, body, readme, example)
         errors += check_example(body, example)

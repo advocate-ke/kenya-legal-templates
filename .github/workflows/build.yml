@@ -64,8 +64,13 @@ jobs:
 
       - name: Create release
         run: |
+          prerelease=""
+          case "$GITHUB_REF_NAME" in
+            v*-starter.*) prerelease="--prerelease" ;;
+          esac
           gh release create "$GITHUB_REF_NAME" dist/* \
             --title "$GITHUB_REF_NAME" \
-            --notes "Kenyan Legal Templates $GITHUB_REF_NAME"
+            --notes "Starter release. The templates are not advocate-reviewed and are not legal advice. Read the not-reviewed notice in each document. Source commit: $GITHUB_SHA" \
+            $prerelease
         env:
           GH_TOKEN: ${{ github.token }}

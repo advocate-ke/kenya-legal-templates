@@ -1,6 +1,7 @@
 # Packs group templates by the moment someone needs them. A pack is "launched"
-# only when every template in it is advocate_reviewed and downloadable; the site
-# shows the others as "Coming next". Slugs not yet in templates/ are planned.
+# when every template in it is downloadable (starter or advocate_reviewed); the
+# site shows the others as "Coming next". Drafts are never published. Slugs not
+# yet in templates/ are planned.
 - slug: starter
   title: Starter Pack
   audience: Founders and developers setting up a business

@@ -14,7 +14,7 @@ statutes:
   - "Computer Misuse and Cybercrimes Act, 2018"
   - "Kenya Information and Communications Act (Cap. 411A)"
   - "Copyright Act, 2001"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -23,6 +23,8 @@ summary: "Terms of use for a Kenyan website or app, covering accounts, acceptabl
 when_to_use: "Use for a website, app or online service that users access in Kenya."
 not_for: "Not a privacy policy, cookie notice or data processing agreement; those are separate documents."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # TERMS OF USE
 

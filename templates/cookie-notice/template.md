@@ -12,7 +12,7 @@ statutes:
   - "Data Protection Act, 2019"
   - "Data Protection (General) Regulations, 2021"
   - "Kenya Information and Communications Act (Cap. 411A)"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -21,6 +21,8 @@ summary: "A cookie notice for a Kenyan website or app, covering cookie categorie
 when_to_use: "Use on a website or app that uses cookies or similar tracking technologies."
 not_for: "Not a privacy policy or a data processing agreement. Use it alongside those documents."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # COOKIE NOTICE
 

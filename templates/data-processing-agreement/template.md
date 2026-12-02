@@ -13,7 +13,7 @@ statutes:
   - "Data Protection (General) Regulations, 2021"
   - "Data Protection (Registration of Data Controllers and Data Processors) Regulations, 2021"
   - "Data Protection (Complaints Handling and Enforcement Procedures) Regulations, 2021"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -22,6 +22,8 @@ summary: "A controller-processor agreement for Kenya, covering instructions, sec
 when_to_use: "Use when one organisation processes personal data on behalf of another."
 not_for: "Not a privacy policy or a controller-to-controller data sharing agreement. Not for employee data processing by an employer."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # DATA PROCESSING AGREEMENT
 

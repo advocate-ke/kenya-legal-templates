@@ -2,7 +2,7 @@
 
 > Free legal templates drafted for Kenyan law. Markdown source, Word downloads, CC0 1.0. Templates only, not legal advice.
 
-Every template lists its Kenyan statutes, last updated date and review status. Check `review_status` before relying on a template: `draft` means it has not yet been reviewed by an advocate.
+Every template lists its Kenyan statutes, last updated date and review status. Check `review_status` before relying on a template: `starter` means it has not been reviewed by an advocate; `advocate_reviewed` means a named advocate signed it off. Starter templates are free starting points, not legal advice.
 
 ## Templates
 
@@ -35,3 +35,4 @@ Every template lists its Kenyan statutes, last updated date and review status. C
 
 - License: CC0 1.0 for templates and documentation; MIT for scripts.
 - A template is a starting point. Have a Kenyan advocate review any document before you sign or rely on it.
+- Starter templates carry a not-reviewed cover page, banner and footer. They are not advocate-reviewed.

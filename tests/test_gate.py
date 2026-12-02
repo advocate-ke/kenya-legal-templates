@@ -57,6 +57,15 @@ class GateTest(unittest.TestCase):
 
     def sign_off(self) -> None:
         """Mark the template reviewed and record the checksum the reviewer would."""
+        body_path = self.folder / "template.md"
+        text = body_path.read_text(encoding="utf-8")
+        text = text.replace(
+            "> **Starter template — not reviewed by an advocate.** This is a starting point, "
+            "not legal advice. Have a Kenyan advocate review and adapt it before you use it. "
+            "Find an advocate: https://advocates.ke/find\n",
+            "",
+        )
+        body_path.write_text(text, encoding="utf-8")
         self.set_field("review_status", '"advocate_reviewed"')
         for field, value in REVIEW.items():
             self.set_field(field, f'"{value}"')
@@ -93,7 +102,7 @@ class GateTest(unittest.TestCase):
             ("not_for", '"Anything."'),
             ("summary", '"A different promise about what this document does for you."'),
             ("distribution", '"guide_only"'),
-            ("version", '"0.2.0"'),
+            ("version", '"0.3.0"'),
             ("display_title", '"Another name"'),
             ("short_description", '"Another purpose."'),
             ("search_terms", '["another use"]'),
@@ -185,7 +194,7 @@ class GateTest(unittest.TestCase):
         footer = " ".join(p.text for p in document.sections[0].footer.paragraphs)
         self.assertNotIn("Jane Wanjiku", footer)
         self.assertNotIn("Reviewed", footer)
-        self.assertIn("Template v0.1.0", footer)
+        self.assertIn("Template v0.2.0", footer)
         self.assertNotIn("advocate_reviewed", document.core_properties.comments)
         self.assertEqual(set(entry["sha256"]), {"sample.md", "sample.docx", "sample.README.md"})
 

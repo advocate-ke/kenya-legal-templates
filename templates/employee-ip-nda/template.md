@@ -15,7 +15,7 @@ statutes:
   - "Employment Act, 2007"
   - "Data Protection Act, 2019"
   - "Kenya Information and Communications Act (Cap. 411A)"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -24,6 +24,8 @@ summary: "An agreement for a Kenyan employee covering confidentiality, IP assign
 when_to_use: "Use for employees who create software, content, designs, inventions or other intellectual property."
 not_for: "Not for contractors; use the contractor agreement. Not a substitute for the employment contract."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # EMPLOYEE IP AND CONFIDENTIALITY AGREEMENT
 

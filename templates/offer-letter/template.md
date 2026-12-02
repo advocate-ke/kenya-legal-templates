@@ -17,7 +17,7 @@ statutes:
   - "Affordable Housing Act, 2024"
   - "Kenya Citizenship and Immigration Act, 2011"
   - "Kenya Information and Communications Act (Cap. 411A)"
-version: "0.1.0"
+version: "0.2.0"
 updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
@@ -26,6 +26,8 @@ summary: "A conditional job offer letter for a Kenyan employer, covering role, p
 when_to_use: "Use to offer a job before the full employment contract is signed."
 not_for: "Not the employment contract. The Employment Act, 2007 requires a written contract with the section 10 particulars; use the employment contract template."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # EMPLOYMENT OFFER LETTER
 

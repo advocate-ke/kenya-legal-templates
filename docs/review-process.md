@@ -66,6 +66,8 @@ A template can move back to `draft` at any time if the law changes or a material
 - [ ] Anything that must be prepared by an advocate under section 34 of the Advocates Act is routed to an advocate.
 - [ ] `distribution` is `download` only if the document is safe to self-serve. Otherwise it is `guide_only`.
 - [ ] For a restricted-category download, the text is `advocate_reviewed`, `section_34_scope` states the cleared scope, and `not_for` mirrors it.
+- [ ] A high-risk document is `guide_only` unless it is `advocate_reviewed`, `high_risk_cleared: true` and has a `high_risk_clearance_ref`.
+- [ ] The starter notice has been removed from a reviewed template.
 - [ ] The disclaimer is adequate.
 
 When the review is complete, update the frontmatter:

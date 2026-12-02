@@ -13,8 +13,8 @@ statutes:
   - "Data Protection Act, 2019"
   - "Kenya Information and Communications Act (Cap. 411A)"
   - "Companies Act, 2015"
-version: "0.1.0"
-updated: "2026-11-30"
+version: "0.2.0"
+updated: "2026-12-01"
 review_status: "starter"
 distribution: "download"
 license: "CC0-1.0"
@@ -22,6 +22,8 @@ summary: "Two-way confidentiality agreement for Kenyan parties exploring a busin
 when_to_use: "Use when two businesses or individuals need to share confidential information before or during a commercial discussion."
 not_for: "Not a non-compete, non-solicitation or intellectual property assignment. Use separate documents for those."
 ---
+
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
 
 # MUTUAL NON-DISCLOSURE AGREEMENT
 
