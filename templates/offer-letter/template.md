@@ -25,9 +25,16 @@ license: "CC0-1.0"
 summary: "A conditional job offer letter for a Kenyan employer, covering role, pay, start date, probation and pre-employment checks."
 when_to_use: "Use to offer a job before the full employment contract is signed."
 not_for: "Not the employment contract. The Employment Act, 2007 requires a written contract with the section 10 particulars; use the employment contract template."
+practice_areas:
+  - "employment-labor"
+review_triggers:
+  - "Are the salary, benefits, probation and start date consistent with the employment contract?"
+  - "Is the role conditional on a work permit, references or a background check?"
+  - "Have you stated the statutory deductions and leave entitlement?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # EMPLOYMENT OFFER LETTER
 

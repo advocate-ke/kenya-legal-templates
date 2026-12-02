@@ -25,9 +25,16 @@ license: "CC0-1.0"
 summary: "Permanent employment contract for Kenyan employers, covering statutory particulars, deductions, leave, notice, confidentiality, IP and data protection."
 when_to_use: "Use for a permanent employee paid monthly, with at least the statutory minimum terms under the Employment Act, 2007."
 not_for: "Not for casual workers, fixed-term projects, independent contractors, or interns. Use the matching template for those engagements."
+practice_areas:
+  - "employment-labor"
+review_triggers:
+  - "Are you relying on a probation clause, a restraint or a deduction that may not be enforceable?"
+  - "Does the role involve overtime, commissions or benefits that are not in the written contract?"
+  - "Will the employee handle personal data or client money?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # EMPLOYMENT CONTRACT (PERMANENT)
 

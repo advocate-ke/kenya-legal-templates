@@ -11,6 +11,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -73,11 +74,17 @@ class StarterTest(unittest.TestCase):
         self.assertIn("About this starter template", text)
         self.assertIn("STARTER TEMPLATE — not reviewed by an advocate", text)
         self.assertIn("STARTER — not reviewed", footer)
-        self.assertIn("Find an advocate: https://advocates.ke/find", text)
+        self.assertIn("Choose a firm to review it", text)
+        self.assertIn("Open the review page", text)
+
+        with ZipFile(self.tmp / "dist" / "sample.docx") as archive:
+            relationships = archive.read("word/_rels/document.xml.rels").decode("utf-8")
+        self.assertIn("https://advocates.ke/templates/sample/review?src=cover", relationships)
+        self.assertIn("https://advocates.ke/templates/sample/review?src=banner", relationships)
 
         markdown = (self.tmp / "dist" / "sample.md").read_text(encoding="utf-8")
-        self.assertIn(validate.STARTER_NOTICE, markdown)
-        self.assertIn("https://advocates.ke/find", markdown)
+        self.assertIn("> **Starter template — not reviewed by an advocate.**", markdown)
+        self.assertIn("https://advocates.ke/templates/sample/review?src=md", markdown)
 
     def test_a_reviewed_template_must_remove_the_starter_notice(self) -> None:
         self.set_field("review_status", '"advocate_reviewed"')

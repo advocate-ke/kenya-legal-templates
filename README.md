@@ -74,7 +74,7 @@ Advocates, paralegals, translators and developers are all welcome. Start with [C
 The short version:
 
 - Do not paste text from a commercial template library. Every contribution must be original or licensed for reuse.
-- Use the `[[placeholder]]` convention and the frontmatter in `schema.json`.
+- Use the `[[placeholder]]` convention and the frontmatter in `schema.json`. Each template declares canonical `practice_areas` for directory matching and 3–5 `review_triggers` for the “Get advice if…” list.
 - A template only becomes `advocate_reviewed` after a named advocate who is admitted, on the Roll and holds a current practising certificate has reviewed it.
 - Sign off your commits with `git commit -s`.
 

@@ -21,9 +21,16 @@ license: "CC0-1.0"
 summary: "Privacy policy for a Kenyan website or app, covering collection, lawful bases, sharing, cross-border transfers, retention, security and data subject rights."
 when_to_use: "Use for a website, app or online service that collects personal data from people in Kenya and needs a public privacy notice."
 not_for: "Not a data processing agreement, an employee privacy notice, a cookie banner, or a sector-specific notice for health, financial or children's services."
+practice_areas:
+  - "technology-data-privacy"
+review_triggers:
+  - "Do you collect personal data through a website, app, WhatsApp or a form?"
+  - "Do you transfer personal data outside Kenya or use overseas service providers?"
+  - "Do you use analytics, advertising or cookies that are not strictly necessary?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # PRIVACY POLICY (KENYA)
 

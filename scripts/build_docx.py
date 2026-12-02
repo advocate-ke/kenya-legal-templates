@@ -19,6 +19,7 @@ from pathlib import Path
 import yaml
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK, WD_COLOR_INDEX, WD_LINE_SPACING
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
@@ -36,7 +37,6 @@ BULLET = re.compile(r"^[-*]\s+(.*)$")
 NUMBERED = re.compile(r"^\d+\.\s+(.*)$")
 RULE = re.compile(r"^-{3,}\s*$")
 SITE = "advocates.ke/templates"
-ADVOCATES_DIRECTORY = "https://advocates.ke/find"
 
 
 def split_frontmatter(text: str) -> tuple[dict, str]:
@@ -122,6 +122,27 @@ def add_bottom_border(paragraph) -> None:
     p_pr.append(borders)
 
 
+def add_hyperlink(paragraph, text: str, url: str) -> None:
+    """Append a real external hyperlink, not a plain URL."""
+    r_id = paragraph.part.relate_to(url, RT.HYPERLINK, is_external=True)
+    hyperlink = OxmlElement("w:hyperlink")
+    hyperlink.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    run_props = OxmlElement("w:rPr")
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "B42318")
+    underline = OxmlElement("w:u")
+    underline.set(qn("w:val"), "single")
+    run_props.append(color)
+    run_props.append(underline)
+    run.append(run_props)
+    text_element = OxmlElement("w:t")
+    text_element.text = text
+    run.append(text_element)
+    hyperlink.append(run)
+    paragraph._p.append(hyperlink)
+
+
 def add_field(paragraph, instruction: str) -> None:
     run = paragraph.add_run()
     run.font.size = Pt(8)
@@ -158,7 +179,7 @@ def starter_cover_note_lines(data: dict, slug: str) -> list[str]:
         "It is a starting point, not legal advice. It may not fit your facts or the current law. "
         "Using it does not create an advocate–client relationship with advocates.ke.",
         "Have a Kenyan advocate review and adapt it before you sign or rely on it.",
-        f"Find an advocate: {ADVOCATES_DIRECTORY}.",
+        "Choose a firm to review this document:",
         "Released under CC0 1.0.",
     ]
 
@@ -195,7 +216,19 @@ def add_cover_note(document: Document, data: dict, slug: str, starter: bool = Fa
         paragraph = document.add_paragraph()
         paragraph.alignment = WD_ALIGN_PARAGRAPH.LEFT
         add_run(paragraph, line)
-    document.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+        if starter and line == "Choose a firm to review this document:":
+            add_hyperlink(
+                paragraph,
+                "Open the review page",
+                f"https://advocates.ke/templates/{slug}/review?src=cover",
+            )
+    triggers = data.get("review_triggers") or []
+    if triggers:
+        label = document.add_paragraph()
+        add_run(label, "Get advice before you sign if:", bold=True)
+        for trigger in triggers:
+            item = document.add_paragraph(style="List Bullet")
+            add_run(item, str(trigger))
 
 
 def example_for(folder: Path) -> dict:
@@ -303,6 +336,8 @@ def build(template_path: Path, slug: str) -> dict:
                 run.font.size = Pt(15)
                 run.font.color.rgb = RGBColor(0x11, 0x11, 0x11)
                 paragraph.paragraph_format.space_after = Pt(10)
+                if reviewed or starter:
+                    paragraph.paragraph_format.page_break_before = True
                 if data.get("review_status") == "draft":
                     banner = document.add_paragraph()
                     banner.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -318,12 +353,21 @@ def build(template_path: Path, slug: str) -> dict:
                     banner.alignment = WD_ALIGN_PARAGRAPH.CENTER
                     banner_run = banner.add_run(
                         "STARTER TEMPLATE — not reviewed by an advocate. Not legal advice. "
-                        "Have a Kenyan advocate review it before you use it."
                     )
                     banner_run.bold = True
                     banner_run.font.size = Pt(9)
                     banner_run.font.name = "Times New Roman"
                     banner_run.font.color.rgb = RGBColor(0xB4, 0x23, 0x18)
+                    add_hyperlink(
+                        banner,
+                        "Choose a firm to review it",
+                        f"https://advocates.ke/templates/{slug}/review?src=banner",
+                    )
+                    tail = banner.add_run(". Delete this note before signing.")
+                    tail.bold = True
+                    tail.font.size = Pt(9)
+                    tail.font.name = "Times New Roman"
+                    tail.font.color.rgb = RGBColor(0xB4, 0x23, 0x18)
                 continue
             style = {2: "Heading 1", 3: "Heading 2", 4: "Heading 3"}.get(level, "Heading 3")
             paragraph = document.add_paragraph(style=style)
@@ -374,7 +418,11 @@ def build(template_path: Path, slug: str) -> dict:
     docx_path = DIST / f"{slug}.docx"
     document.save(docx_path)
     markdown_path = DIST / f"{slug}.md"
-    shutil.copyfile(template_path, markdown_path)
+    markdown = source.replace(
+        "https://advocates.ke/templates",
+        f"https://advocates.ke/templates/{slug}/review?src=md",
+    )
+    markdown_path.write_text(markdown, encoding="utf-8")
     readme_path = DIST / f"{slug}.README.md"
     shutil.copyfile(template_path.parent / "README.md", readme_path)
 
@@ -387,6 +435,8 @@ def build(template_path: Path, slug: str) -> dict:
         "category": data["category"],
         "summary": data["summary"],
         "statutes": data["statutes"],
+        "practice_areas": data.get("practice_areas", []),
+        "review_triggers": data.get("review_triggers", []),
         "version": data["version"],
         "updated": data["updated"],
         "review_status": data["review_status"],

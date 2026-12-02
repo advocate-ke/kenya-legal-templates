@@ -23,9 +23,17 @@ license: "CC0-1.0"
 summary: "An agreement for a Kenyan employee covering confidentiality, IP assignment, moral rights, pre-existing IP and return of materials."
 when_to_use: "Use for employees who create software, content, designs, inventions or other intellectual property."
 not_for: "Not for contractors; use the contractor agreement. Not a substitute for the employment contract."
+practice_areas:
+  - "employment-labor"
+  - "technology-data-privacy"
+review_triggers:
+  - "Will the employee create software, content, designs or inventions?"
+  - "Does the employee own pre-existing IP or work on outside projects?"
+  - "Have you recorded the copyright assignment at KECOBO?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # EMPLOYEE IP AND CONFIDENTIALITY AGREEMENT
 

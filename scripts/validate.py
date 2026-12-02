@@ -47,13 +47,17 @@ LOCKED_FIELDS = (
     "high_risk",
     "high_risk_cleared",
     "high_risk_clearance_ref",
+    "practice_areas",
+    "review_triggers",
 )
 
 STARTER_NOTICE = (
     "> **Starter template — not reviewed by an advocate.** This is a starting point, "
     "not legal advice. Have a Kenyan advocate review and adapt it before you use it. "
-    "Find an advocate: https://advocates.ke/find"
+    "Find an advocate: https://advocates.ke/templates"
 )
+
+PRACTICE_AREA_SLUGS = {"commercial-corporate", "employment-labor", "technology-data-privacy"}
 
 REQUIRED_SECTIONS = [
     "when to use",
@@ -108,6 +112,18 @@ def check_required_fields(data: dict, slug: str) -> list[str]:
         errors.append("updated must be a valid YYYY-MM-DD date")
     if not isinstance(data.get("statutes"), list) or not data["statutes"]:
         errors.append("statutes must be a non-empty list")
+
+    areas = data.get("practice_areas")
+    if not isinstance(areas, list) or not areas:
+        errors.append("practice_areas must be a non-empty list")
+    elif any(area not in PRACTICE_AREA_SLUGS for area in areas):
+        errors.append("practice_areas contains an unknown canonical slug")
+
+    triggers = data.get("review_triggers")
+    if not isinstance(triggers, list) or not (3 <= len(triggers) <= 5):
+        errors.append("review_triggers must contain 3 to 5 items")
+    elif any(not isinstance(trigger, str) or len(trigger.strip()) < 10 for trigger in triggers):
+        errors.append("review_triggers items must be non-empty text")
     for field, limit in (("display_title", 80), ("short_description", 160)):
         if field in data and (
             not isinstance(data[field], str) or not data[field].strip() or len(data[field]) > limit

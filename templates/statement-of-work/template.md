@@ -22,9 +22,16 @@ license: "CC0-1.0"
 summary: "A statement of work for a Kenyan project, covering scope, deliverables, milestones, acceptance, change control and payment."
 when_to_use: "Use with a contractor, consultancy or services agreement to define a specific project."
 not_for: "Not a substitute for the main services agreement. Use it as a schedule to a master agreement, or with the contractor agreement."
+practice_areas:
+  - "commercial-corporate"
+review_triggers:
+  - "Is the scope, acceptance criteria and payment tied to a deliverable?"
+  - "Can the client request extra work without a written change order?"
+  - "Who owns the work product and any pre-existing intellectual property?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # STATEMENT OF WORK
 

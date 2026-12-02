@@ -83,7 +83,7 @@ reviewed_checksum: "<run python3 scripts/checksum.py templates/<slug>>"
 updated: "2026-11-30"
 ```
 
-`practice_year` is the LSK practising year the reviewer held at the time of review. Certificates expire on 31 December, so check the current year roster. `reviewed_checksum` locks everything the advocate approved: the template body, the folder README (Kenyan law notes, execution notes, pitfalls), the filled example (`example.yaml`) and the legal metadata (`title`, `category`, `statutes`, `version`, `summary`, `when_to_use`, `not_for`, `distribution` and the `section_34_*` fields). CI fails if any of them changes while the template is still marked reviewed. Record the checksum last, after every other field is final. If a change is approved, record a new checksum and a new `reviewed_on`; if it is not, set `review_status: draft` first.
+`practice_year` is the LSK practising year the reviewer held at the time of review. Certificates expire on 31 December, so check the current year roster. `reviewed_checksum` locks everything the advocate approved: the template body, the folder README (Kenyan law notes, execution notes, pitfalls), the filled example (`example.yaml`) and the legal metadata (`title`, `category`, `practice_areas`, `review_triggers`, `statutes`, `version`, `summary`, `when_to_use`, `not_for`, `distribution` and the `section_34_*` fields). CI fails if any of them changes while the template is still marked reviewed. Record the checksum last, after every other field is final. If a change is approved, record a new checksum and a new `reviewed_on`; if it is not, set `review_status: draft` first.
 
 For a restricted-category download, also record the scope cleared by the written advice:
 

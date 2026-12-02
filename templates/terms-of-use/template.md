@@ -22,9 +22,17 @@ license: "CC0-1.0"
 summary: "Terms of use for a Kenyan website or app, covering accounts, acceptable use, IP, payments, liability and disputes."
 when_to_use: "Use for a website, app or online service that users access in Kenya."
 not_for: "Not a privacy policy, cookie notice or data processing agreement; those are separate documents."
+practice_areas:
+  - "technology-data-privacy"
+  - "commercial-corporate"
+review_triggers:
+  - "Does the service collect user content, payments or personal data?"
+  - "Are you excluding liability for death, personal injury, fraud or consumer rights?"
+  - "Do you have a refund, cancellation and acceptable-use policy?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # TERMS OF USE
 

@@ -24,9 +24,17 @@ license: "CC0-1.0"
 summary: "Agreement for a Kenyan business to engage an independent contractor, covering scope, fees, tax, IP ownership, confidentiality and no employment relationship."
 when_to_use: "Use when engaging a freelancer, consultant or contractor who runs their own business and is not an employee."
 not_for: "Not for employees, casual workers, interns or anyone the business controls like an employee. Use the employment contract for employees."
+practice_areas:
+  - "commercial-corporate"
+  - "employment-labor"
+review_triggers:
+  - "Will this person work fixed hours, use your equipment, or work only for you? They may be an employee."
+  - "Will they create code, content, designs or inventions that your business needs to own?"
+  - "Will they handle personal data, client money or confidential information?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # INDEPENDENT CONTRACTOR AGREEMENT
 

@@ -21,9 +21,16 @@ license: "CC0-1.0"
 summary: "Two-way confidentiality agreement for Kenyan parties exploring a business relationship, with data protection and compelled-disclosure clauses."
 when_to_use: "Use when two businesses or individuals need to share confidential information before or during a commercial discussion."
 not_for: "Not a non-compete, non-solicitation or intellectual property assignment. Use separate documents for those."
+practice_areas:
+  - "commercial-corporate"
+review_triggers:
+  - "Are you sharing customer data, source code or pricing before a signed agreement is in place?"
+  - "Does the other side work for a competitor or a company you may later acquire?"
+  - "Will you need to disclose information to investors, staff or contractors?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # MUTUAL NON-DISCLOSURE AGREEMENT
 

@@ -20,9 +20,16 @@ license: "CC0-1.0"
 summary: "A cookie notice for a Kenyan website or app, covering cookie categories, consent, third parties and how to manage preferences."
 when_to_use: "Use on a website or app that uses cookies or similar tracking technologies."
 not_for: "Not a privacy policy or a data processing agreement. Use it alongside those documents."
+practice_areas:
+  - "technology-data-privacy"
+review_triggers:
+  - "Does your site use analytics, advertising or third-party embeds?"
+  - "Do you load non-essential cookies before consent?"
+  - "Have you listed each provider, purpose and retention period?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # COOKIE NOTICE
 

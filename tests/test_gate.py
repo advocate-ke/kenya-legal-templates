@@ -59,12 +59,7 @@ class GateTest(unittest.TestCase):
         """Mark the template reviewed and record the checksum the reviewer would."""
         body_path = self.folder / "template.md"
         text = body_path.read_text(encoding="utf-8")
-        text = text.replace(
-            "> **Starter template — not reviewed by an advocate.** This is a starting point, "
-            "not legal advice. Have a Kenyan advocate review and adapt it before you use it. "
-            "Find an advocate: https://advocates.ke/find\n",
-            "",
-        )
+        text = text.replace(validate.STARTER_NOTICE + "\n", "")
         body_path.write_text(text, encoding="utf-8")
         self.set_field("review_status", '"advocate_reviewed"')
         for field, value in REVIEW.items():
@@ -106,6 +101,8 @@ class GateTest(unittest.TestCase):
             ("display_title", '"Another name"'),
             ("short_description", '"Another purpose."'),
             ("search_terms", '["another use"]'),
+            ("practice_areas", '["commercial-corporate", "employment-labor"]'),
+            ("review_triggers", '["Another trigger one", "Another trigger two", "Another trigger three"]'),
         ):
             with self.subTest(field=field):
                 self.tearDown()
@@ -182,9 +179,9 @@ class GateTest(unittest.TestCase):
 
         document = Document(self.tmp / "dist" / "sample.docx")
         texts = [p.text for p in document.paragraphs]
-        breaks = [i for i, p in enumerate(document.paragraphs) if 'w:type="page"' in p._p.xml]
-        self.assertTrue(breaks, "the cover note ends with a page break")
-        cover, contract = texts[: breaks[0] + 1], texts[breaks[0] + 1 :]
+        breaks = [i for i, p in enumerate(document.paragraphs) if 'w:pageBreakBefore' in p._p.xml]
+        self.assertTrue(breaks, "the title starts on a new page after the cover")
+        cover, contract = texts[: breaks[0]], texts[breaks[0] :]
 
         self.assertIn("delete this page before you use it", cover[0])
         self.assertTrue(any("Reviewed by Jane Wanjiku" in t for t in cover))

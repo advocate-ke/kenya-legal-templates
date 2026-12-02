@@ -21,9 +21,16 @@ license: "CC0-1.0"
 summary: "A controller-processor agreement for Kenya, covering instructions, security, sub-processors, breach notification, data subject rights and cross-border transfers."
 when_to_use: "Use when one organisation processes personal data on behalf of another."
 not_for: "Not a privacy policy or a controller-to-controller data sharing agreement. Not for employee data processing by an employer."
+practice_areas:
+  - "technology-data-privacy"
+review_triggers:
+  - "Does a vendor process personal data on your behalf?"
+  - "Will data be stored or accessed outside Kenya?"
+  - "Do you have a 48-hour breach notification and deletion process?"
+
 ---
 
-> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/find
+> **Starter template — not reviewed by an advocate.** This is a starting point, not legal advice. Have a Kenyan advocate review and adapt it before you use it. Find an advocate: https://advocates.ke/templates
 
 # DATA PROCESSING AGREEMENT
 
