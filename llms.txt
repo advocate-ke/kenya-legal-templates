@@ -26,10 +26,10 @@ Every template lists its Kenyan statutes, last updated date and review status. C
 
 ## Documentation
 
-- [Editorial standards](https://advocates.ke/templates/docs/editorial-standards): drafting rules and structure.
-- [Review process](https://advocates.ke/templates/docs/review-process): how a template becomes advocate-reviewed.
-- [Legal verification notes](https://advocates.ke/templates/docs/legal-verification): sources, verified points and open items.
-- [Roadmap](https://advocates.ke/templates/docs/roadmap): what is planned next.
+- [Editorial standards](https://github.com/advocate-ke/kenya-legal-templates/blob/main/docs/editorial-standards.md): drafting rules and structure.
+- [Review process](https://github.com/advocate-ke/kenya-legal-templates/blob/main/docs/review-process.md): how a template becomes advocate-reviewed.
+- [Legal verification notes](https://github.com/advocate-ke/kenya-legal-templates/blob/main/docs/legal-verification.md): sources, verified points and open items.
+- [Roadmap](https://github.com/advocate-ke/kenya-legal-templates/blob/main/docs/roadmap.md): what is planned next.
 
 ## Notes
 
